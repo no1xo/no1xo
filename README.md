@@ -1,55 +1,128 @@
-<!--
-  Profile README for @no1xo
-  Keep this page focused on shipped work and verifiable project details.
--->
-
 <div align="center">
 
 # no1xo
 
-### AI Systems · Knowledge Infrastructure · Software Engineering
+### AI SYSTEMS · KNOWLEDGE ENGINEERING · OPEN SOURCE
 
-Building practical systems for memory, retrieval, and developer workflows.
+**Build. Innovate. Explore.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-no1xo-181717?style=for-the-badge&logo=github)](https://github.com/no1xo)
-[![Profile](https://img.shields.io/badge/Explore%20repositories-0A66C2?style=for-the-badge&logo=github)](https://github.com/no1xo?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/no1xo)
+[![Repositories](https://img.shields.io/badge/Repositories-0A66C2?style=for-the-badge&logo=github)](https://github.com/no1xo?tab=repositories)
+[![Focus](https://img.shields.io/badge/Focus-AI%20%26%20RAG-5B4BDB?style=for-the-badge)](https://github.com/no1xo)
 
 </div>
 
 ---
 
-## About
+## ◈ PROFILE
 
-I work on software projects spanning AI-oriented infrastructure, knowledge systems, and engineering tools. My current focus is building reliable, modular foundations that can run locally and remain independent of any single model or provider.
+I build software at the intersection of **AI systems, knowledge infrastructure, and dependable engineering**. My current interests include local-first architecture, retrieval systems, semantic search, and modular tools.
 
-## Featured work
+<div align="center">
 
-| Project | Focus |
-|---|---|
-| [**selfmemo**](https://github.com/no1xo/selfmemo) | Local-first, provider-independent memory and RAG foundation. Includes lexical retrieval with SQLite FTS5, provider-neutral semantic retrieval, and durable vector-index synchronization. |
-| [**Qnengine**](https://github.com/no1xo/Qnengine) | Question and knowledge engine project. |
-| [**trendy**](https://github.com/no1xo/trendy) | Dataset-oriented trend bot for product and seller categories. |
-| [**slam**](https://github.com/no1xo/slam) | Learning and research repository for Simultaneous Localization and Mapping (SLAM). |
-| [**spec_pattern**](https://github.com/no1xo/spec_pattern) | Specification and pattern-oriented project. |
-| [**Code_Repo**](https://github.com/no1xo/Code_Repo) | Development resources and code collection. |
+| **CORE FOCUS** | **ENGINEERING PRINCIPLES** |
+|:---:|:---:|
+| AI · RAG · Knowledge Systems | Local-first · Modular · Provider-independent |
+| Semantic Retrieval · Data Infrastructure | Reliable · Testable · Maintainable |
 
-## Engineering interests
+</div>
 
-- Local-first and provider-independent architecture
-- Retrieval-augmented generation (RAG) and semantic search
-- Knowledge and memory systems
-- Reliable data synchronization and storage
-- Modular software design
+## ◈ FEATURED PROJECTS
 
-## Find me
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- GitHub: [@no1xo](https://github.com/no1xo)
-- Repositories: [github.com/no1xo?tab=repositories](https://github.com/no1xo?tab=repositories)
+### [selfmemo](https://github.com/no1xo/selfmemo)
+**Personal Knowledge System**
+
+Local-first, provider-independent memory and RAG foundation. Includes SQLite FTS5 lexical retrieval, semantic retrieval contracts, and durable vector-index synchronization.
+
+Python · SQLite · RAG
+
+</td>
+<td width="50%" valign="top">
+
+### [Qnengine](https://github.com/no1xo/Qnengine)
+**Question & Knowledge Engine**
+
+A project focused on question answering and knowledge workflows.
+
+Knowledge Systems
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [trendy](https://github.com/no1xo/trendy)
+**Trend Analysis Tools**
+
+Dataset-oriented trend bot for product and seller categories.
+
+Python · Data
+
+</td>
+<td width="50%" valign="top">
+
+### [slam](https://github.com/no1xo/slam)
+**Simultaneous Localization & Mapping**
+
+Learning and research repository covering SLAM concepts, courses, and papers.
+
+SLAM · Robotics
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [spec_pattern](https://github.com/no1xo/spec_pattern)
+**Specification Patterns**
+
+A repository for specification- and pattern-oriented engineering work.
+
+</td>
+<td width="50%" valign="top">
+
+### [Code_Repo](https://github.com/no1xo/Code_Repo)
+**Development Resources**
+
+A collection of development resources and code.
+
+</td>
+</tr>
+</table>
+
+## ◈ TECHNOLOGY & INTERESTS
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**AI Systems** / **Retrieval-Augmented Generation** / **Semantic Search**  
+**Local-first Architecture** / **Knowledge Engineering** / **Software Design**
+
+</div>
+
+## ◈ GITHUB ACTIVITY
+
+<div align="center">
+
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=no1xo&bg_color=0d1117&color=58a6ff&line=2563eb&point=8b5cf6&area=true&hide_border=true)
+
+</div>
 
 ---
 
 <div align="center">
 
-*Build systems that are useful, understandable, and dependable.*
+**OPEN SOURCE** · **CONTINUOUS LEARNING** · **LIFELONG GROWTH**
+
+<sub>Building useful systems, one commit at a time.</sub>
 
 </div>
