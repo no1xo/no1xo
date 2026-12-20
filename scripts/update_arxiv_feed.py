@@ -76,6 +76,14 @@ def main() -> None:
             "topic": topic_for(title, summary, categories),
         })
 
+    if not entries:
+        if OUTPUT.exists():
+            previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            if previous.get("papers"):
+                print(f"arXiv returned no entries; retaining {len(previous['papers'])} previously indexed papers.")
+                return
+        raise RuntimeError("arXiv returned no entries and no previous paper index is available.")
+
     entries.sort(key=lambda item: item["published"], reverse=True)
     feed_updated = clean(root.findtext(f"{ATOM}updated"))
     payload = {
