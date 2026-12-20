@@ -36,6 +36,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Test news topic classifier
+        run: python -m unittest scripts/test_news_topics.py
+
       - name: Fetch and normalize arXiv papers
         run: python scripts/update_arxiv_feed.py
 
