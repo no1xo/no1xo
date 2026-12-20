@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-labelledby="t d">
+<title id="t">Knowledge systems architecture</title><desc id="d">A flow from sources through indexing and retrieval to applications, with a local-first data layer.</desc>
+<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#101d32"/><stop offset="1" stop-color="#15152b"/></linearGradient><linearGradient id="stroke"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect width="1100" height="260" rx="16" fill="#080f1c"/>
+<g font-family="Inter,Segoe UI,Arial" text-anchor="middle">
+<g fill="url(#panel)" stroke="url(#stroke)" stroke-width="1.5"><rect x="35" y="65" width="210" height="105" rx="12"/><rect x="315" y="65" width="210" height="105" rx="12"/><rect x="595" y="65" width="210" height="105" rx="12"/><rect x="875" y="65" width="190" height="105" rx="12"/></g>
+<g fill="#e2e8f0" font-size="18" font-weight="700"><text x="140" y="108">SOURCES</text><text x="420" y="108">INDEX</text><text x="700" y="108">RETRIEVAL</text><text x="970" y="108">APPLICATIONS</text></g>
+<g fill="#94a3b8" font-size="12"><text x="140" y="135">Files · Notes · Data</text><text x="420" y="135">Parse · Chunk · Embed</text><text x="700" y="135">Lexical · Semantic · Rank</text><text x="970" y="135">Assistants · Workflows</text></g>
+<g stroke="#38bdf8" stroke-width="2" fill="none"><path d="M245 117H305l-8 -6m8 6l-8 6M525 117H585l-8 -6m8 6l-8 6M805 117H865l-8 -6m8 6l-8 6"/></g>
+<rect x="315" y="200" width="490" height="38" rx="8" fill="#0f253b" stroke="#2563eb"/><text x="560" y="224" fill="#7dd3fc" font-size="13" font-weight="600">LOCAL-FIRST DATA LAYER  ·  SQLITE  ·  PROVIDER-INDEPENDENT</text>
+<path d="M420 170V200M700 170V200" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 4"/>
+</g></svg>
