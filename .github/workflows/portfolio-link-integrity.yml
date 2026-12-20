@@ -1,0 +1,45 @@
+name: Portfolio link integrity
+
+on:
+  pull_request:
+    paths:
+      - "site/**"
+      - "scripts/check_portfolio_links.py"
+      - ".github/workflows/portfolio-link-integrity.yml"
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "scripts/check_portfolio_links.py"
+      - ".github/workflows/portfolio-link-integrity.yml"
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-link-integrity-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Validate local references and build external URL list
+        run: python scripts/check_portfolio_links.py --external-url-file /tmp/portfolio-external-urls.txt
+
+      - name: Check external links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --max-retries 2 --timeout 20 /tmp/portfolio-external-urls.txt
+          fail: true
