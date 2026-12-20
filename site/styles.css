@@ -7,6 +7,8 @@
 .trend-intro{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:15px}
 .trend-intro>div,.feed-status{display:flex;align-items:center;gap:10px}
 .live-dot{width:7px;height:7px;display:inline-block;border-radius:50%;background:#48d7bd;box-shadow:0 0 12px #48d7bd88}
+.feed-status.degraded .live-dot{background:#e6b66d;box-shadow:0 0 12px #e6b66d88}
+.feed-health-detail{flex-basis:100%;margin-left:17px;color:#e6b66d;font-size:8px;white-space:normal}
 .trend-disclaimer{font:9px var(--mono);letter-spacing:.08em;color:#637e95}
 .trend-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .trend-card{position:relative;min-height:176px;padding:21px;border:1px solid #1c354b;border-radius:7px;background:linear-gradient(145deg,#0c1d2e,#0a1725);overflow:hidden}
