@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">no1xo — AI systems and knowledge engineering</title><desc id="desc">Dark navy technical banner with luminous blue network paths and a central knowledge node.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#0b1d36"/><stop offset="1" stop-color="#11112b"/></linearGradient><radialGradient id="glow"><stop stop-color="#1d9bf0" stop-opacity=".35"/><stop offset="1" stop-color="#1d9bf0" stop-opacity="0"/></radialGradient><linearGradient id="line"><stop stop-color="#22d3ee" stop-opacity=".12"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".2"/></linearGradient></defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/><circle cx="880" cy="150" r="230" fill="url(#glow)"/>
+<g fill="none" stroke="url(#line)" stroke-width="1.5"><path d="M650 30L760 90 880 42 1000 105 1150 45M610 130L760 90 850 170 1000 105 1140 210M680 275L850 170 950 265 1100 290M760 90L760 230 850 170 950 265 1000 105M880 42L850 170 1100 290M610 130L760 230 950 265"/></g>
+<g fill="#67e8f9"><circle cx="760" cy="90" r="4"/><circle cx="880" cy="42" r="3"/><circle cx="1000" cy="105" r="5"/><circle cx="850" cy="170" r="7"/><circle cx="950" cy="265" r="4"/><circle cx="760" cy="230" r="3"/><circle cx="1100" cy="290" r="3"/></g>
+<g fill="none" stroke="#38bdf8" opacity=".55"><circle cx="850" cy="170" r="28"/><circle cx="850" cy="170" r="48" stroke-dasharray="3 8"/><circle cx="850" cy="170" r="70" stroke-dasharray="1 9"/></g>
+<text x="72" y="118" fill="#e6f1ff" font-family="Inter,Segoe UI,Arial" font-size="56" font-weight="700" letter-spacing="2">no1xo</text>
+<text x="75" y="160" fill="#8bdcff" font-family="Inter,Segoe UI,Arial" font-size="17" letter-spacing="3">AI SYSTEMS  /  KNOWLEDGE ENGINEERING</text>
+<path d="M75 190H430" stroke="#38bdf8" stroke-width="2" opacity=".8"/>
+<text x="75" y="226" fill="#c7d2e4" font-family="Inter,Segoe UI,Arial" font-size="16">Local-first intelligence. Reliable software. Open exploration.</text>
+<text x="75" y="276" fill="#64748b" font-family="monospace" font-size="12">BUILD  ·  RETRIEVE  ·  REASON  ·  SHIP</text>
+</svg>
