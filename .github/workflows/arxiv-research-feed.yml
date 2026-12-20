@@ -17,6 +17,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.changes.outputs.changed }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -49,19 +51,27 @@ jobs:
           git commit -m "chore: refresh arXiv research feed"
           git push
 
-      # GITHUB_TOKEN pushes do not trigger another workflow; deploy the updated
-      # static site in this run so the refreshed JSON becomes publicly visible.
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout updated main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
       - name: Configure Pages
-        if: steps.changes.outputs.changed == 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
-        if: steps.changes.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
       - name: Deploy updated portfolio
-        if: steps.changes.outputs.changed == 'true'
         id: deployment
         uses: actions/deploy-pages@v4
