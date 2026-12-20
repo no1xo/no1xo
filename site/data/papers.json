@@ -1,0 +1,85 @@
+{
+  "source": "arXiv Atom feed",
+  "source_url": "https://rss.arxiv.org/atom/cs.AI+cs.LG+cs.CL+cs.CV+cs.RO+stat.ML",
+  "updated": null,
+  "generated_at": "2026-12-20T00:00:00Z",
+  "count": 4,
+  "papers": [
+    {
+      "id": "2612.17347",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel"
+      ],
+      "summary": "Introduces a benchmark for multimodal search that tests evidence aggregation across multiple images, visual disambiguation, and reasoning over distributed visual context rather than relying on a single image.",
+      "published": "2026-12-10T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.17347",
+      "pdf": "https://arxiv.org/pdf/2612.17347",
+      "categories": [
+        "cs.CV"
+      ],
+      "topic": "Agents"
+    },
+    {
+      "id": "2612.18117",
+      "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+      "authors": [
+        "Chenyu Wang",
+        "Junkai Chen",
+        "Zhongkai Xue",
+        "Zhetao Guo",
+        "Shu Wu"
+      ],
+      "summary": "Presents an agent-memory benchmark spanning images, multi-page PDFs, and videos, organized around retrieval, reasoning, and memory management tasks.",
+      "published": "2026-12-11T00:00:00Z",
+      "url": "https://arxiv.org/abs/2612.18117",
+      "pdf": "https://arxiv.org/pdf/2612.18117",
+      "categories": [
+        "cs.AI"
+      ],
+      "topic": "Retrieval & RAG"
+    },
+    {
+      "id": "2608.07006",
+      "title": "Does More Retrieved Evidence Help Visual Retrieval-Augmented Generation with Diffusion Language Models?",
+      "authors": [
+        "Jiankun Wang",
+        "Yisen Gao",
+        "Ziwei Zhang",
+        "Xingcheng Fu",
+        "Jiaxin Bai"
+      ],
+      "summary": "Studies a trade-off in visual RAG: retrieving more evidence can improve coverage, while passing every retrieved item to generation can reduce answer accuracy through source-coherence loss.",
+      "published": "2026-12-06T00:00:00Z",
+      "url": "https://arxiv.org/abs/2608.07006",
+      "pdf": "https://arxiv.org/pdf/2608.07006",
+      "categories": [
+        "cs.CL"
+      ],
+      "topic": "Retrieval & RAG"
+    },
+    {
+      "id": "2608.20379",
+      "title": "A Survey on Foundations and Frontiers of Multimodal Agentic Frameworks: Techniques and Applications",
+      "authors": [
+        "Neel Mokaria",
+        "Rishie Raj",
+        "Dheeraj Baiju",
+        "Xiaoqian Shen",
+        "Shraman Pramanick"
+      ],
+      "summary": "Surveys multimodal agent architectures across perception, reasoning, planning, memory, and action, including trade-offs in integration strategies, efficiency, and deployment.",
+      "published": "2026-06-28T00:00:00Z",
+      "url": "https://arxiv.org/abs/2608.20379",
+      "pdf": "https://arxiv.org/pdf/2608.20379",
+      "categories": [
+        "cs.AI"
+      ],
+      "topic": "Multimodal"
+    }
+  ]
+}
