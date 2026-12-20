@@ -67,12 +67,30 @@
         <p class="research-method">The feed is refreshed daily by GitHub Actions. Titles, authors, abstracts, dates, and links come from arXiv. Topic labels are lightweight keyword-based groupings; they are not peer review, quality scores, or claims of scientific consensus.</p>
         <div class="news-desk">
           <div class="papers-header news-heading"><div><div class="eyebrow">ACADEMIC PUBLISHERS · AI LABS · DEVELOPER PLATFORMS</div><h3>AI & technology pulse</h3><p>Official research and technology updates, indexed as source links.</p></div><div class="feed-status"><span class="live-dot"></span><span id="news-updated">Loading source index…</span></div></div>
-          <div class="news-toolbar" role="group" aria-label="Filter updates">
-            <button class="news-filter active" data-news-filter="All" type="button">All sources</button>
-            <button class="news-filter" data-news-filter="Academic publications" type="button">Publications</button>
-            <button class="news-filter" data-news-filter="Academic research" type="button">Research labs</button>
-            <button class="news-filter" data-news-filter="AI labs" type="button">AI labs</button>
-            <button class="news-filter" data-news-filter="Open-source & developer" type="button">Developer</button>
+          <div class="news-filter-block">
+            <span class="news-filter-label">SOURCE</span>
+            <div class="news-toolbar" role="group" aria-label="Filter updates by source">
+              <button class="news-filter active" data-news-filter="All" type="button">All sources</button>
+              <button class="news-filter" data-news-filter="Academic publications" type="button">Publications</button>
+              <button class="news-filter" data-news-filter="Academic research" type="button">Research labs</button>
+              <button class="news-filter" data-news-filter="AI labs" type="button">AI labs</button>
+              <button class="news-filter" data-news-filter="Open-source & developer" type="button">Developer</button>
+            </div>
+          </div>
+          <div class="news-filter-block topic-filter-block">
+            <span class="news-filter-label">RESEARCH TOPIC · AUTOMATIC HEADLINE TAGS</span>
+            <div class="news-toolbar" role="group" aria-label="Filter updates by research topic">
+              <button class="news-topic-filter active" data-topic-filter="All" type="button">All topics</button>
+              <button class="news-topic-filter" data-topic-filter="Agents & Tool Use" type="button">Agents</button>
+              <button class="news-topic-filter" data-topic-filter="LLMs & Foundation Models" type="button">LLMs</button>
+              <button class="news-topic-filter" data-topic-filter="NLP & Language" type="button">NLP</button>
+              <button class="news-topic-filter" data-topic-filter="Speech & Audio" type="button">Speech</button>
+              <button class="news-topic-filter" data-topic-filter="Multimodal & Vision" type="button">Vision</button>
+              <button class="news-topic-filter" data-topic-filter="Robotics & Embodied AI" type="button">Robotics</button>
+              <button class="news-topic-filter" data-topic-filter="AI Safety & Evaluation" type="button">Safety</button>
+              <button class="news-topic-filter" data-topic-filter="ML Systems & Efficiency" type="button">ML systems</button>
+              <button class="news-topic-filter" data-topic-filter="General AI Research" type="button">General</button>
+            </div>
           </div>
           <div class="news-grid" id="news-grid" aria-live="polite"><div class="paper-empty">Loading official source updates…</div></div>
           <p class="research-method news-policy">Source policy: metadata-only display (headline, publisher, date and original link). No article text, abstracts, descriptions, images or PDFs are copied into this portfolio. RSS availability is not treated as a republication license; each source retains its own rights and terms.</p>
@@ -185,9 +203,11 @@
       const grid = document.getElementById('news-grid');
       const updated = document.getElementById('news-updated');
       const buttons = [...document.querySelectorAll('.news-filter')];
+      const topicButtons = [...document.querySelectorAll('.news-topic-filter')];
       if (!grid || !updated) return;
       let items = [];
-      let active = 'All';
+      let activeGroup = 'All';
+      let activeTopic = 'All';
       const make = (tag, cls, value) => {
         const node = document.createElement(tag);
         if (cls) node.className = cls;
@@ -201,7 +221,10 @@
           new Intl.DateTimeFormat('en', {year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(date);
       };
       function render() {
-        const visible = items.filter(item => active === 'All' || item.group === active);
+        const visible = items.filter(item =>
+          (activeGroup === 'All' || item.group === activeGroup) &&
+          (activeTopic === 'All' || item.topic === activeTopic)
+        );
         grid.replaceChildren();
         if (!visible.length) {
           grid.append(make('div','paper-empty','No updates are available for this filter yet.'));
@@ -210,7 +233,7 @@
         visible.forEach(item => {
           const card = make('article','news-item');
           const meta = make('div','news-meta');
-          meta.append(make('span','news-group',item.group),make('time','news-date',dateLabel(item.published)));
+          meta.append(make('span','news-group',item.topic || 'General AI Research'),make('time','news-date',dateLabel(item.published)));
           const link = make('a','news-title',item.title);
           try {
             const target = new URL(item.url);
@@ -227,8 +250,13 @@
         });
       }
       buttons.forEach(button => button.addEventListener('click', () => {
-        active = button.dataset.newsFilter;
+        activeGroup = button.dataset.newsFilter;
         buttons.forEach(item => item.classList.toggle('active', item === button));
+        render();
+      }));
+      topicButtons.forEach(button => button.addEventListener('click', () => {
+        activeTopic = button.dataset.topicFilter;
+        topicButtons.forEach(item => item.classList.toggle('active', item === button));
         render();
       }));
       fetch('data/news.json', {cache:'no-store'})
