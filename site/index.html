@@ -66,7 +66,7 @@
         <div class="research-source"><span>DATA: arXiv Atom feed · cs.AI / cs.LG / cs.CL / cs.CV / cs.RO / stat.ML</span><a href="https://arxiv.org" target="_blank" rel="noreferrer">Browse arXiv ↗</a></div>
         <p class="research-method">The feed is refreshed daily by GitHub Actions. Titles, authors, abstracts, dates, and links come from arXiv. Topic labels are lightweight keyword-based groupings; they are not peer review, quality scores, or claims of scientific consensus.</p>
         <div class="news-desk">
-          <div class="papers-header news-heading"><div><div class="eyebrow">ACADEMIC PUBLISHERS · AI LABS · DEVELOPER PLATFORMS</div><h3>AI & technology pulse</h3><p>Official research and technology updates, indexed as source links.</p></div><div class="feed-status"><span class="live-dot"></span><span id="news-updated">Loading source index…</span></div></div>
+          <div class="papers-header news-heading"><div><div class="eyebrow">ACADEMIC PUBLISHERS · AI LABS · DEVELOPER PLATFORMS</div><h3>AI & technology pulse</h3><p>Official research and technology updates, indexed as source links.</p></div><div class="feed-status" id="news-status" role="status" aria-live="polite"><span class="live-dot" aria-hidden="true"></span><span id="news-updated">Loading source index…</span><span id="news-health-detail" class="feed-health-detail" hidden></span></div></div>
           <div class="news-filter-block">
             <span class="news-filter-label">SOURCE</span>
             <div class="news-toolbar" role="group" aria-label="Filter updates by source">
@@ -202,9 +202,11 @@
     (() => {
       const grid = document.getElementById('news-grid');
       const updated = document.getElementById('news-updated');
+      const status = document.getElementById('news-status');
+      const healthDetail = document.getElementById('news-health-detail');
       const buttons = [...document.querySelectorAll('.news-filter')];
       const topicButtons = [...document.querySelectorAll('.news-topic-filter')];
-      if (!grid || !updated) return;
+      if (!grid || !updated || !status || !healthDetail) return;
       let items = [];
       let activeGroup = 'All';
       let activeTopic = 'All';
@@ -263,11 +265,24 @@
         .then(response => { if (!response.ok) throw new Error('Source index unavailable'); return response.json(); })
         .then(data => {
           items = Array.isArray(data.items) ? data.items : [];
-          updated.textContent = (data.source_count || 0) + ' feeds · ' + items.length + ' links · updated ' + dateLabel(data.updated);
+          const failedSources = Array.isArray(data.failed_sources)
+            ? data.failed_sources.filter(name => typeof name === 'string' && name.trim())
+            : [];
+          const sourceCount = Number.isFinite(data.source_count) ? data.source_count : 0;
+          const attemptedSources = sourceCount + failedSources.length;
+          updated.textContent = sourceCount + '/' + attemptedSources + ' feeds · ' + items.length + ' links · updated ' + dateLabel(data.updated);
+          status.classList.toggle('degraded', failedSources.length > 0);
+          healthDetail.hidden = failedSources.length === 0;
+          healthDetail.textContent = failedSources.length
+            ? 'Unavailable: ' + failedSources.join(', ')
+            : '';
           render();
         })
         .catch(() => {
           updated.textContent = 'Source index temporarily unavailable';
+          status.classList.add('degraded');
+          healthDetail.hidden = false;
+          healthDetail.textContent = 'Feed health could not be verified.';
           grid.replaceChildren(make('div','paper-empty','The source index could not be loaded. Visit the original research and publisher sites directly.'));
         });
     })();
