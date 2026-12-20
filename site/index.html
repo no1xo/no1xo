@@ -65,6 +65,19 @@
         </div>
         <div class="research-source"><span>DATA: arXiv Atom feed · cs.AI / cs.LG / cs.CL / cs.CV / cs.RO / stat.ML</span><a href="https://arxiv.org" target="_blank" rel="noreferrer">Browse arXiv ↗</a></div>
         <p class="research-method">The feed is refreshed daily by GitHub Actions. Titles, authors, abstracts, dates, and links come from arXiv. Topic labels are lightweight keyword-based groupings; they are not peer review, quality scores, or claims of scientific consensus.</p>
+        <div class="news-desk">
+          <div class="papers-header news-heading"><div><div class="eyebrow">ACADEMIC PUBLISHERS · AI LABS · DEVELOPER PLATFORMS</div><h3>AI & technology pulse</h3><p>Official research and technology updates, indexed as source links.</p></div><div class="feed-status"><span class="live-dot"></span><span id="news-updated">Loading source index…</span></div></div>
+          <div class="news-toolbar" role="group" aria-label="Filter updates">
+            <button class="news-filter active" data-news-filter="All" type="button">All sources</button>
+            <button class="news-filter" data-news-filter="Academic publications" type="button">Publications</button>
+            <button class="news-filter" data-news-filter="Academic research" type="button">Research labs</button>
+            <button class="news-filter" data-news-filter="AI labs" type="button">AI labs</button>
+            <button class="news-filter" data-news-filter="Open-source & developer" type="button">Developer</button>
+          </div>
+          <div class="news-grid" id="news-grid" aria-live="polite"><div class="paper-empty">Loading official source updates…</div></div>
+          <p class="research-method news-policy">Source policy: metadata-only display (headline, publisher, date and original link). No article text, abstracts, descriptions, images or PDFs are copied into this portfolio. RSS availability is not treated as a republication license; each source retains its own rights and terms.</p>
+          <div class="research-source"><span>ACADEMIC: JMLR · PMLR · NEURIPS · ICLR · BAIR · MIT</span><span>PRIMARY SOURCES: OPENAI · DEEPMIND · GOOGLE · MICROSOFT · HUGGING FACE · NVIDIA · AWS · QWEN</span></div>
+        </div>
       </div>
     </section>
     <section class="section wrap" id="systems">
@@ -166,6 +179,68 @@
         .catch(() => {
           updated.textContent = 'Feed temporarily unavailable';
           grid.replaceChildren(element('div','paper-empty','The arXiv feed could not be loaded right now. The research section will recover when the scheduled feed refresh succeeds. Visit arXiv directly for current submissions.'));
+        });
+    })();
+    (() => {
+      const grid = document.getElementById('news-grid');
+      const updated = document.getElementById('news-updated');
+      const buttons = [...document.querySelectorAll('.news-filter')];
+      if (!grid || !updated) return;
+      let items = [];
+      let active = 'All';
+      const make = (tag, cls, value) => {
+        const node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (value !== undefined) node.textContent = value;
+        return node;
+      };
+      const dateLabel = value => {
+        if (!value) return 'Date unavailable';
+        const date = new Date(value);
+        return Number.isNaN(date.getTime()) ? 'Date unavailable' :
+          new Intl.DateTimeFormat('en', {year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(date);
+      };
+      function render() {
+        const visible = items.filter(item => active === 'All' || item.group === active);
+        grid.replaceChildren();
+        if (!visible.length) {
+          grid.append(make('div','paper-empty','No updates are available for this filter yet.'));
+          return;
+        }
+        visible.forEach(item => {
+          const card = make('article','news-item');
+          const meta = make('div','news-meta');
+          meta.append(make('span','news-group',item.group),make('time','news-date',dateLabel(item.published)));
+          const link = make('a','news-title',item.title);
+          try {
+            const target = new URL(item.url);
+            if (target.protocol !== 'https:') throw new Error('Unsafe URL');
+            link.href = target.href;
+          } catch (_) {
+            return;
+          }
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          const source = make('div','news-source',item.source);
+          card.append(meta,link,source);
+          grid.append(card);
+        });
+      }
+      buttons.forEach(button => button.addEventListener('click', () => {
+        active = button.dataset.newsFilter;
+        buttons.forEach(item => item.classList.toggle('active', item === button));
+        render();
+      }));
+      fetch('data/news.json', {cache:'no-store'})
+        .then(response => { if (!response.ok) throw new Error('Source index unavailable'); return response.json(); })
+        .then(data => {
+          items = Array.isArray(data.items) ? data.items : [];
+          updated.textContent = (data.source_count || 0) + ' feeds · ' + items.length + ' links · updated ' + dateLabel(data.updated);
+          render();
+        })
+        .catch(() => {
+          updated.textContent = 'Source index temporarily unavailable';
+          grid.replaceChildren(make('div','paper-empty','The source index could not be loaded. Visit the original research and publisher sites directly.'));
         });
     })();
   </script>
