@@ -36,6 +36,60 @@ FEEDS = [
     {"name": "Qwen", "group": "Open-source & developer", "url": "https://qwenlm.github.io/blog/index.xml"},
 ]
 
+
+TOPIC_RULES = [
+    ("Agents & Tool Use", [
+        r"\\bagents?\\b", r"\\bagentic\\b", r"agent[- ]mediated", r"agentcore",
+        r"tool[- ]use", r"multi[- ]agent", r"autonomous agent", r"agentic coding",
+        r"orchestrat", r"agent harness",
+    ]),
+    ("AI Safety & Evaluation", [
+        r"\\bsafety\\b", r"\\bsafe\\b", r"alignment", r"evaluation", r"benchmark",
+        r"human oversight", r"refusal", r"guardrail", r"red[- ]team", r"watermark",
+        r"robustness", r"unlearn", r"content authenticity", r"privacy at risk",
+    ]),
+    ("Robotics & Embodied AI", [
+        r"robot", r"embodied", r"manipulation", r"navigation", r"\\bslam\\b",
+        r"autonomous driv", r"physical environment", r"world model",
+    ]),
+    ("Speech & Audio", [
+        r"speech", r"\\basr\\b", r"audio", r"transcri", r"text[- ]to[- ]speech",
+        r"\\bvoice\\b", r"spoken language",
+    ]),
+    ("Multimodal & Vision", [
+        r"multimodal", r"\\bvision\\b", r"\\bimage(s)?\\b", r"video",
+        r"visual", r"diffusion", r"segmentation", r"image generator",
+    ]),
+    ("NLP & Language", [
+        r"\\bnlp\\b", r"linguistic", r"language technolog", r"machine translation",
+        r"multilingual", r"lexical", r"treebank", r"dependency parsing",
+        r"semantic centrality", r"token stream",
+    ]),
+    ("ML Systems & Efficiency", [
+        r"inference", r"efficien", r"quantiz", r"distill", r"scaling law",
+        r"low[- ]rank", r"distributed", r"gpu", r"kernel", r"latency",
+        r"model specializer", r"small model", r"\\b(cost|costs)\\b",
+        r"\\btraining\\b", r"fine[- ]tun", r"\\blora\\b",
+    ]),
+    ("LLMs & Foundation Models", [
+        r"\\bllm(s)?\\b", r"large language model", r"foundation model",
+        r"\\bgpt\\b", r"\\bgemini\\b", r"\\bqwen\\b", r"\\bmistral\\b",
+        r"\\bglm\\b", r"nemotron", r"\\bgemma\\b", r"chatgpt",
+        r"reasoning", r"reinforcement learning", r"language model",
+        r"embedding", r"\\btransformer(s)?\\b",
+    ]),
+]
+
+def classify_topic(title: str) -> str:
+    """Assign one deterministic topic from the headline only; not a semantic verdict."""
+    text = (title or "").casefold()
+    scores = []
+    for priority, (topic, patterns) in enumerate(TOPIC_RULES):
+        score = sum(1 for pattern in patterns if re.search(pattern, text))
+        if score:
+            scores.append((score, -priority, topic))
+    return max(scores)[2] if scores else "General AI Research"
+
 def local_name(tag: str) -> str:
     return tag.rsplit("}", 1)[-1].lower()
 
@@ -109,6 +163,7 @@ def parse_feed(feed: dict) -> list[dict]:
             "title": title,
             "source": feed["name"],
             "group": feed["group"],
+            "topic": classify_topic(title),
             "published": parse_date(date),
             "url": link,
             "source_url": feed["url"],
