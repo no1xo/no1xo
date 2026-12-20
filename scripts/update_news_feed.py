@@ -16,7 +16,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 OUTPUT = Path("site/data/news.json")
-PER_SOURCE_LIMIT = 7
+PER_SOURCE_LIMIT = 4
 TOTAL_LIMIT = 70
 
 FEEDS = [
