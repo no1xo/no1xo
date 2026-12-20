@@ -27,6 +27,9 @@ class PortfolioParser(HTMLParser):
         if attrs.get("id"):
             self.ids.append(attrs["id"])
         for attr in ("href", "src"):
+            # A preconnect is a browser hint, not a navigable destination.
+            if attr == "href" and tag == "link" and "preconnect" in attrs.get("rel", "").lower().split():
+                continue
             value = attrs.get(attr)
             if value:
                 self.references.append((f"<{tag} {attr}>", value))
