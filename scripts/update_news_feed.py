@@ -9,7 +9,8 @@ from email.utils import parsedate_to_datetime
 from hashlib import sha256
 from html import unescape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+import math
 import json
 import re
 import urllib.request
@@ -100,35 +101,43 @@ def child_text(node: ET.Element, names: set[str]) -> str:
     return ""
 
 def canonical_https(url: str) -> str:
+    """Return a conservative HTTPS URL, removing fragments and known tracking keys."""
     url = unescape((url or "").strip())
     if url.startswith("//"):
         url = "https:" + url
-    parsed = urlsplit(url)
-    if parsed.scheme == "http" and parsed.hostname in {"jmlr.org", "www.jmlr.org"}:
-        url = "https://" + parsed.netloc + parsed.path
-        if parsed.query:
-            url += "?" + parsed.query
-        if parsed.fragment:
-            url += "#" + parsed.fragment
+    try:
         parsed = urlsplit(url)
-    if parsed.scheme != "https" or not parsed.netloc:
+        host = (parsed.hostname or "").lower()
+        if parsed.scheme == "http" and host in {"jmlr.org", "www.jmlr.org"}:
+            parsed = parsed._replace(scheme="https")
+        if parsed.scheme != "https" or not host or parsed.username or parsed.password:
+            return ""
+        port = parsed.port
+        netloc = host if port in (None, 443) else host + ":" + str(port)
+        query = [(key, value) for key, value in parse_qsl(parsed.query, keep_blank_values=True)
+                 if not key.casefold().startswith("utm_")
+                 and key.casefold() not in {"fbclid", "gclid", "dclid", "mc_cid", "mc_eid"}]
+        return urlunsplit(("https", netloc, parsed.path or "/", urlencode(query, doseq=True), ""))
+    except ValueError:
         return ""
-    return url
-
 def parse_date(value: str) -> str:
+    """Normalize RSS/Atom dates to UTC; invalid or implausibly future dates are blank."""
     if not value:
         return ""
     try:
         try:
-            parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            parsed = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
         except ValueError:
             parsed = parsedate_to_datetime(value)
         if parsed.tzinfo is None:
             parsed = parsed.replace(tzinfo=timezone.utc)
-        return parsed.astimezone(timezone.utc).isoformat()
+        parsed = parsed.astimezone(timezone.utc)
+        from datetime import timedelta
+        if parsed > datetime.now(timezone.utc) + timedelta(hours=48):
+            return ""
+        return parsed.isoformat()
     except (TypeError, ValueError, OverflowError):
         return ""
-
 def parse_feed(feed: dict) -> list[dict]:
     request = urllib.request.Request(
         feed["url"],
@@ -155,7 +164,7 @@ def parse_feed(feed: dict) -> list[dict]:
         if not title or not link:
             continue
         title = re.sub(r"<[^>]*>", "", unescape(title)).strip()
-        if not title:
+        if not title or re.fullmatch(r"v\d+(?:\.\d+)*", title, flags=re.IGNORECASE):
             continue
         date = child_text(node, {"published", "updated", "pubdate", "date", "issued"})
         entries.append({
@@ -175,29 +184,33 @@ def parse_feed(feed: dict) -> list[dict]:
 def main() -> None:
     collected = []
     successful = 0
+    failed_sources = []
     for feed in FEEDS:
         try:
             items = parse_feed(feed)
             if items:
                 collected.extend(items)
                 successful += 1
-                print(f"OK {feed['name']}: {len(items)} items")
+                print("OK " + feed["name"] + ": " + str(len(items)) + " items")
             else:
-                print(f"WARN {feed['name']}: feed parsed but contained no usable HTTPS entries")
+                failed_sources.append(feed["name"])
+                print("WARN " + feed["name"] + ": no usable entries")
         except Exception as error:
-            print(f"WARN {feed['name']}: {type(error).__name__}: {error}")
+            failed_sources.append(feed["name"])
+            print("WARN " + feed["name"] + ": " + type(error).__name__ + ": " + str(error))
 
-    if successful == 0 or not collected:
-        raise RuntimeError("No configured academic or AI feeds could be read; keeping the previous dataset.")
+    minimum_success = max(1, math.ceil(len(FEEDS) * 0.5))
+    if successful < minimum_success or not collected:
+        raise RuntimeError("Only " + str(successful) + "/" + str(len(FEEDS)) +
+                           " feeds produced usable entries (minimum " + str(minimum_success) +
+                           "); keeping the previous dataset.")
 
     unique = {}
     for item in collected:
-        unique[item["url"]] = item
-    items = sorted(
-        unique.values(),
-        key=lambda item: item["published"] or "",
-        reverse=True,
-    )[:TOTAL_LIMIT]
+        unique.setdefault(item["url"], item)
+    items = sorted(unique.values(),
+                   key=lambda item: (bool(item["published"]), item["published"] or ""),
+                   reverse=True)[:TOTAL_LIMIT]
 
     now = datetime.now(timezone.utc).isoformat()
     payload = {
@@ -205,13 +218,16 @@ def main() -> None:
         "updated": now,
         "source_count": successful,
         "item_count": len(items),
+        "failed_sources": failed_sources,
         "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
         "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
         "items": items,
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote {len(items)} link-only items from {successful}/{len(FEEDS)} feeds to {OUTPUT}")
+    print("Wrote " + str(len(items)) + " unique link-only items from " +
+          str(successful) + "/" + str(len(FEEDS)) + " feeds to " + str(OUTPUT) +
+          "; " + str(len(failed_sources)) + " source(s) failed or returned no usable entries.")
 
 if __name__ == "__main__":
     main()
