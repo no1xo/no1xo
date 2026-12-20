@@ -69,14 +69,14 @@ TOPIC_RULES = [
         r"inference", r"efficien", r"quantiz", r"distill", r"scaling law",
         r"low[- ]rank", r"distributed", r"gpu", r"kernel", r"latency",
         r"model specializer", r"small model", r"\b(cost|costs)\b",
-        r"\btraining\b", r"fine[- ]tun", r"\blora\b",
+        r"fine[- ]tun", r"\blora\b",
     ]),
     ("LLMs & Foundation Models", [
         r"\bllm(s)?\b", r"large language model", r"foundation model",
         r"\bgpt\b", r"\bgemini\b", r"\bqwen\b", r"\bmistral\b",
         r"\bglm\b", r"nemotron", r"\bgemma\b", r"chatgpt",
         r"reasoning", r"reinforcement learning", r"language model",
-        r"embedding", r"\btransformer(s)?\b",
+        r"embedding", r"\btransformer(s)?\b", r"fine[- ]tun",
     ]),
 ]
 
