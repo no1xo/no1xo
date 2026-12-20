@@ -58,7 +58,7 @@ TOPIC_RULES = [
     ]),
     ("Multimodal & Vision", [
         r"multimodal", r"\bvision\b", r"\bimage(s)?\b", r"video",
-        r"visual", r"diffusion", r"segmentation", r"image generator",
+        r"visual", r"segmentation", r"image generator",
     ]),
     ("NLP & Language", [
         r"\bnlp\b", r"linguistic", r"language technolog", r"machine translation",
@@ -206,6 +206,7 @@ def main() -> None:
         "source_count": successful,
         "item_count": len(items),
         "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
+        "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
         "items": items,
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
