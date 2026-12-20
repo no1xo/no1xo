@@ -25,7 +25,6 @@ FEEDS = [
     {"name": "Berkeley AI Research", "group": "Academic research", "url": "https://bair.berkeley.edu/blog/feed.xml"},
     {"name": "MIT News · AI", "group": "Academic research", "url": "https://news.mit.edu/rss/topic/artificial-intelligence2"},
     {"name": "OpenAI", "group": "AI labs", "url": "https://openai.com/news/rss.xml"},
-    {"name": "Google DeepMind", "group": "AI labs", "url": "https://deepmind.google/blog/rss.xml"},
     {"name": "Google AI", "group": "AI labs", "url": "https://blog.google/innovation-and-ai/technology/ai/rss/"},
     {"name": "Mistral AI", "group": "AI labs", "url": "https://mistral.ai/news/rss"},
     {"name": "Google Research", "group": "AI labs", "url": "https://research.google/blog/rss/"},
