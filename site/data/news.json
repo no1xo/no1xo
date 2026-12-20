@@ -170,7 +170,7 @@
       "title": "To adapt an AI model to a small device, keep its training notes concise",
       "source": "MIT News · AI",
       "group": "Academic research",
-      "topic": "ML Systems & Efficiency",
+      "topic": "General AI Research",
       "published": "2026-12-17T21:00:00+00:00",
       "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
       "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
@@ -210,7 +210,7 @@
       "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
       "source": "NVIDIA Developer",
       "group": "Open-source & developer",
-      "topic": "ML Systems & Efficiency",
+      "topic": "LLMs & Foundation Models",
       "published": "2026-12-17T17:15:10+00:00",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
       "source_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/"
@@ -290,7 +290,7 @@
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
       "source": "Microsoft Research",
       "group": "AI labs",
-      "topic": "ML Systems & Efficiency",
+      "topic": "AI Safety & Evaluation",
       "published": "2026-12-14T17:01:03+00:00",
       "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
       "source_url": "https://www.microsoft.com/en-us/research/feed/"
@@ -500,7 +500,7 @@
       "title": "Enhancing Causal Effect Estimation with Diffusion-Generated Data",
       "source": "Journal of Machine Learning Research",
       "group": "Academic publications",
-      "topic": "Multimodal & Vision",
+      "topic": "General AI Research",
       "published": "",
       "url": "https://jmlr.org/papers/v27/25-0717.html",
       "source_url": "https://jmlr.org/jmlr.xml"
@@ -565,5 +565,6 @@
       "url": "https://proceedings.mlr.press/v4",
       "source_url": "https://proceedings.mlr.press/feed"
     }
-  ]
+  ],
+  "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item."
 }
