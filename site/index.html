@@ -17,7 +17,7 @@
   <header class="topbar wrap">
     <a class="wordmark" href="#top"><img class="mark-image" src="assets/avatar-mark.svg" alt=""><span>no1xo<span class="dot">.</span></span></a>
     <nav aria-label="Main navigation">
-      <a href="#systems">Systems</a><a href="#work">Selected work</a><a href="#principles">Principles</a>
+      <a href="#systems">Systems</a><a href="#research">Research</a><a href="#work">Selected work</a><a href="#principles">Principles</a>
       <a class="nav-cta" href="https://github.com/no1xo" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
     </nav>
   </header>
@@ -54,10 +54,30 @@
       <div class="system-tags"><span>01 — INGESTION</span><span>02 — INDEXING</span><span>03 — RETRIEVAL</span><span>04 — APPLICATION</span></div>
     </section>
 
+
+    <section class="section research-section" id="research">
+      <div class="wrap">
+        <div class="section-head research-heading"><div><div class="eyebrow">02 / RESEARCH DESK · ARXIV</div><h2>Reading the frontier.<br><span class="gradient">Separating signal from noise.</span></h2></div><p class="section-note">A continuously refreshed reading list across AI, machine learning, language, vision, and robotics. Primary-source links first; interpretation stays explicit.</p></div>
+        <div class="trend-intro"><div><span class="live-dot"></span><span class="eyebrow">RESEARCH AREAS TO WATCH</span></div><span class="trend-disclaimer">Curated themes · not a popularity ranking</span></div>
+        <div class="trend-grid">
+          <article class="trend-card"><span class="trend-number">01</span><h3>Agentic systems</h3><p>Tool use, planning, long-running tasks, memory, and the evaluation of agents in real environments.</p><span class="trend-foot">ORCHESTRATION / RELIABILITY</span></article>
+          <article class="trend-card"><span class="trend-number">02</span><h3>Reasoning & verification</h3><p>Moving beyond plausible answers toward checkable intermediate steps, verifiable rewards, and robust evaluation.</p><span class="trend-foot">EVALUATION / RL</span></article>
+          <article class="trend-card"><span class="trend-number">03</span><h3>Multimodal models</h3><p>Models that connect language with images, video, audio, and spatial evidence — not just text prompts.</p><span class="trend-foot">VISION / AUDIO / VIDEO</span></article>
+          <article class="trend-card"><span class="trend-number">04</span><h3>Retrieval & memory</h3><p>Grounding model outputs in external evidence, managing context, and retaining useful information over time.</p><span class="trend-foot">RAG / MEMORY / SEARCH</span></article>
+          <article class="trend-card"><span class="trend-number">05</span><h3>Efficient intelligence</h3><p>Inference cost, compact models, quantization, distillation, and architectures that make deployment practical.</p><span class="trend-foot">EFFICIENCY / SYSTEMS</span></article>
+          <article class="trend-card"><span class="trend-number">06</span><h3>Embodied AI</h3><p>Connecting perception and decision-making to robotics, navigation, manipulation, and physical environments.</p><span class="trend-foot">ROBOTICS / WORLD MODELS</span></article>
+        </div>
+        <div class="papers-header"><div><div class="eyebrow">PRIMARY SOURCES</div><h3>Latest papers</h3><p>Recent submissions from selected arXiv research categories.</p></div><div class="feed-status"><span class="live-dot"></span><span id="feed-updated">Loading research feed…</span></div></div>
+        <div class="paper-controls"><label class="paper-search-label" for="paper-search">SEARCH PAPERS</label><input id="paper-search" type="search" placeholder="Title, author, abstract…" autocomplete="off"><div class="paper-filters" role="group" aria-label="Filter papers"><button class="filter-button active" data-filter="All" type="button">All</button><button class="filter-button" data-filter="Agents" type="button">Agents</button><button class="filter-button" data-filter="Reasoning" type="button">Reasoning</button><button class="filter-button" data-filter="Multimodal" type="button">Multimodal</button><button class="filter-button" data-filter="Retrieval & RAG" type="button">RAG & memory</button><button class="filter-button" data-filter="Efficiency" type="button">Efficiency</button><button class="filter-button" data-filter="Robotics" type="button">Robotics</button><button class="filter-button" data-filter="Machine Learning" type="button">ML</button></div></div>
+        <div class="paper-grid" id="paper-grid" aria-live="polite"><div class="paper-empty">Retrieving the latest papers from the curated arXiv feed…</div></div>
+        <div class="research-source"><span>DATA: arXiv Atom feed · cs.AI / cs.LG / cs.CL / cs.CV / cs.RO / stat.ML</span><a href="https://arxiv.org" target="_blank" rel="noreferrer">Browse arXiv ↗</a></div>
+        <p class="research-method">The feed is refreshed daily by GitHub Actions. Titles, authors, abstracts, dates, and links come from arXiv. Topic labels are lightweight keyword-based groupings; they are not peer review, quality scores, or claims of scientific consensus.</p>
+      </div>
+    </section>
     <section class="section work-section" id="work"><div class="wrap">
       <div class="section-head"><div><div class="eyebrow">02 / SELECTED WORK</div><h2>Projects with a purpose.</h2></div><p class="section-note">A selection of repositories exploring knowledge systems, data, robotics, and software engineering.</p></div>
       <div class="project-grid">
-        <a class="project-card featured" href="https://github.com/no1xo/selfmemo" target="_blank" rel="noreferrer"><div class="card-top"><span class="project-index">PROJECT / 001</span><span class="arrow">↗</span></div><img class="project-cover" src="assets/project-selfmemo.svg" alt="Local-first memory system illustration" loading="lazy"><div class="project-symbol">⌘</div><h3>selfmemo</h3><p>Local-first personal knowledge and memory infrastructure, with lexical and semantic retrieval foundations.</p><div class="chips"><span>PYTHON</span><span>SQLITE FTS5</span><span>RAG</span></div></a>
+        <a class="project-card featured" href="https://github.com/no1xo/selfmemo" target="_blank" rel="noreferrer"><div class="card-top"><span class="project-index">PROJECT / 001</span><span class="project-status">IN DEVELOPMENT</span><span class="arrow">↗</span></div><img class="project-cover" src="assets/project-selfmemo.svg" alt="Local-first memory system illustration" loading="lazy"><div class="project-symbol">⌘</div><h3>selfmemo</h3><p>An active build of a local-first personal knowledge system. Current work focuses on durable memory, retrieval quality, and reliable indexing.</p><div class="chips"><span>PYTHON</span><span>SQLITE FTS5</span><span>RAG</span></div></a>
         <a class="project-card" href="https://github.com/no1xo/Qnengine" target="_blank" rel="noreferrer"><div class="card-top"><span class="project-index">PROJECT / 002</span><span class="arrow">↗</span></div><img class="project-cover" src="assets/project-qnengine.svg" alt="Question and knowledge workflow illustration" loading="lazy"><div class="project-symbol">⌕</div><h3>Qnengine</h3><p>Question and knowledge workflows — a repository in the knowledge-engineering space.</p><div class="chips"><span>KNOWLEDGE</span><span>Q&amp;A</span></div></a>
         <a class="project-card" href="https://github.com/no1xo/trendy" target="_blank" rel="noreferrer"><div class="card-top"><span class="project-index">PROJECT / 003</span><span class="arrow">↗</span></div><img class="project-cover" src="assets/project-trendy.svg" alt="Trend analysis illustration" loading="lazy"><div class="project-symbol">↗</div><h3>trendy</h3><p>Dataset-oriented trend analysis for product and seller categories.</p><div class="chips"><span>PYTHON</span><span>DATA</span></div></a>
         <a class="project-card" href="https://github.com/no1xo/slam" target="_blank" rel="noreferrer"><div class="card-top"><span class="project-index">PROJECT / 004</span><span class="arrow">↗</span></div><img class="project-cover" src="assets/project-slam.svg" alt="SLAM mapping illustration" loading="lazy"><div class="project-symbol">⌖</div><h3>slam</h3><p>Learning and research material around simultaneous localization and mapping.</p><div class="chips"><span>SLAM</span><span>ROBOTICS</span></div></a>
@@ -73,6 +93,81 @@
     <section class="closing wrap"><div class="closing-grid"><div><div class="eyebrow">OPEN SOURCE / CONTINUOUS LEARNING</div><h2>Build with intent.<br><span class="gradient">Explore with rigor.</span></h2></div><a class="button primary" href="https://github.com/no1xo" target="_blank" rel="noreferrer">Explore GitHub ↗</a></div></section>
   </main>
   <footer class="footer wrap"><a class="wordmark" href="#top"><img class="mark-image" src="assets/avatar-mark.svg" alt=""><span>no1xo<span class="dot">.</span></span></a><span>AI SYSTEMS · KNOWLEDGE ENGINEERING · OPEN SOURCE</span><span>© <span id="year">2026</span> no1xo</span></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (() => {
+      const grid = document.getElementById('paper-grid');
+      const search = document.getElementById('paper-search');
+      const updated = document.getElementById('feed-updated');
+      const filters = [...document.querySelectorAll('.filter-button')];
+      let papers = [];
+      let activeFilter = 'All';
+      const dateLabel = value => {
+        const date = new Date(value);
+        return Number.isNaN(date.getTime()) ? 'Date unavailable' : new Intl.DateTimeFormat('en', {year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(date);
+      };
+      const element = (tag, className, value) => {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (value !== undefined) node.textContent = value;
+        return node;
+      };
+      function render() {
+        const query = search.value.trim().toLowerCase();
+        const visible = papers.filter(paper => {
+          const matchesTopic = activeFilter === 'All' || paper.topic === activeFilter;
+          const haystack = [paper.title, paper.summary, paper.authors.join(' '), paper.id, paper.topic].join(' ').toLowerCase();
+          return matchesTopic && haystack.includes(query);
+        });
+        grid.replaceChildren();
+        if (!visible.length) {
+          grid.append(element('div','paper-empty','No papers match this filter. Try another topic or search term.'));
+          return;
+        }
+        visible.forEach(paper => {
+          const card = element('article','paper-card');
+          const meta = element('div','paper-meta');
+          meta.append(element('span','paper-topic',paper.topic),element('time','paper-date',dateLabel(paper.published)));
+          const title = element('h4','',paper.title);
+          const authors = element('p','paper-authors',paper.authors.join(', ') + (paper.authors.length === 5 ? ' et al.' : ''));
+          const summary = element('p','paper-abstract',paper.summary);
+          const footer = element('div','paper-footer');
+          const id = element('span','paper-id','arXiv:' + paper.id);
+          const links = element('div','paper-links');
+          const abstractLink = element('a','paper-link','Abstract ↗');
+          abstractLink.href = paper.url;
+          abstractLink.target = '_blank';
+          abstractLink.rel = 'noreferrer';
+          const pdfLink = element('a','paper-link secondary','PDF ↓');
+          pdfLink.href = paper.pdf;
+          pdfLink.target = '_blank';
+          pdfLink.rel = 'noreferrer';
+          links.append(abstractLink,pdfLink);
+          footer.append(id,links);
+          card.append(meta,title,authors,summary,footer);
+          grid.append(card);
+        });
+      }
+      filters.forEach(button => button.addEventListener('click', () => {
+        activeFilter = button.dataset.filter;
+        filters.forEach(item => item.classList.toggle('active', item === button));
+        render();
+      }));
+      search.addEventListener('input', render);
+      fetch('data/papers.json', {cache:'no-store'})
+        .then(response => { if (!response.ok) throw new Error('Research feed unavailable'); return response.json(); })
+        .then(data => {
+          papers = Array.isArray(data.papers) ? data.papers : [];
+          updated.textContent = data.updated ? 'Feed updated ' + dateLabel(data.updated) + ' · ' + papers.length + ' papers' : papers.length + ' papers';
+          if (!papers.length) throw new Error('No papers in feed yet');
+          render();
+        })
+        .catch(() => {
+          updated.textContent = 'Feed temporarily unavailable';
+          grid.replaceChildren(element('div','paper-empty','The arXiv feed could not be loaded right now. The research section will recover when the scheduled feed refresh succeeds. Visit arXiv directly for current submissions.'));
+        });
+    })();
+  </script>
 </body>
 </html>

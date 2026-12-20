@@ -36,9 +36,9 @@ I build software at the intersection of **AI systems, knowledge infrastructure, 
 
 ### ◈ [selfmemo](https://github.com/no1xo/selfmemo)
 
-**Personal Knowledge System**
+**Personal Knowledge System · IN DEVELOPMENT**
 
-Local-first, provider-independent memory and RAG foundation. Includes SQLite FTS5 lexical retrieval, semantic retrieval contracts, and durable vector-index synchronization.
+An active, unfinished build of a local-first, provider-independent memory system. Current engineering work focuses on lexical and semantic retrieval, durable indexing, and dependable synchronization.
 
 Python · SQLite · RAG
 
