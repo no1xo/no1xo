@@ -85,3 +85,12 @@
 .news-source{margin-top:auto;padding-top:8px;border-top:1px solid #203b52;font:9px var(--mono);color:#a9bfd2}
 .news-policy{margin-top:14px}
 @media(max-width:560px){.news-grid{grid-template-columns:1fr}.news-heading{align-items:flex-start}}
+
+/* Research feed topic filters */
+.news-filter-block{margin:0 0 12px}
+.news-filter-label{display:block;margin:0 0 7px;color:#85a2ba;font:8px var(--mono);letter-spacing:.14em}
+.topic-filter-block{padding-top:2px}
+.news-topic-filter{border:1px solid #36546d;background:#0a1928;color:#b9cad9;border-radius:4px;padding:7px 10px;font:8px var(--mono);cursor:pointer}
+.news-topic-filter:hover,.news-topic-filter.active{border-color:#397f9a;background:#103047;color:#a6f0f8}
+.news-group{display:inline-flex;max-width:75%;padding:4px 7px;border:1px solid #28536b;border-radius:3px;background:#0d2a3b;color:#9ce9f5;line-height:1.35}
+
