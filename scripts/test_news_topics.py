@@ -70,5 +70,19 @@ class FeedQualityTests(unittest.TestCase):
         self.assertEqual(parse_date(""), "")
 
 
+class ExistingFeedIndexTests(unittest.TestCase):
+    def test_checked_in_index_has_unique_https_links_and_consistent_counts(self):
+        import json
+        from pathlib import Path
+        payload = json.loads(Path("site/data/news.json").read_text(encoding="utf-8"))
+        items = payload["items"]
+        urls = [item["url"] for item in items]
+        self.assertEqual(payload["item_count"], len(items))
+        self.assertEqual(len(urls), len(set(urls)))
+        self.assertTrue(all(url.startswith("https://") for url in urls))
+        self.assertTrue(all(item.get("topic") for item in items))
+        self.assertTrue(all(item.get("title") and item.get("source") for item in items))
+
+
 if __name__ == "__main__":
     unittest.main()
