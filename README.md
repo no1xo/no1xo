@@ -129,3 +129,10 @@ A collection of development resources and code.
 <sub>Building useful systems, one commit at a time.</sub>
 
 </div>
+
+
+## 04 / ENGINEERING ACTIVITY
+
+![GitHub Metrics](./github-metrics.svg)
+
+<sub>Metrics are generated automatically by GitHub Actions. The committed SVG remains available if a scheduled run is delayed.</sub>
