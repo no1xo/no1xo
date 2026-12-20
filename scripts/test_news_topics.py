@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timedelta, timezone
 
-from scripts.update_news_feed import canonical_https, classify_topic, parse_date
+from scripts.update_news_feed import FEEDS, canonical_https, classify_topic, parse_date
 
 
 class TopicClassifierTests(unittest.TestCase):
@@ -82,6 +82,10 @@ class ExistingFeedIndexTests(unittest.TestCase):
         self.assertTrue(all(url.startswith("https://") for url in urls))
         self.assertTrue(all(item.get("topic") for item in items))
         self.assertTrue(all(item.get("title") and item.get("source") for item in items))
+        failed_sources = payload.get("failed_sources", [])
+        self.assertEqual(payload["source_count"] + len(failed_sources), len(FEEDS))
+        feed_names = {feed["name"] for feed in FEEDS}
+        self.assertTrue(set(failed_sources).issubset(feed_names))
 
 
 if __name__ == "__main__":
