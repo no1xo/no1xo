@@ -2,7 +2,7 @@
 
 ![no1xo — AI Systems & Knowledge Engineering](assets/profile-hero.svg)
 
-### AI SYSTEMS · KNOWLEDGE ENGINEERING · OPEN SOURCE
+### AI SYSTEMS · KNOWLEDGE ENGINEERING · OPEN SOURCE\n\n[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20the%20system-0e7490?style=for-the-badge)](https://no1xo.github.io/no1xo/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github)](https://github.com/no1xo)
 [![Projects](https://img.shields.io/badge/Explore-Projects-2563eb?style=for-the-badge)](https://github.com/no1xo?tab=repositories)
@@ -12,7 +12,7 @@
 
 ---
 
-## 01 / PROFILE
+## 01 / PROFILE\n\nExplore the full visual engineering portfolio: **[no1xo — AI Systems Engineering](https://no1xo.github.io/no1xo/)**.
 
 I build software at the intersection of **AI systems, knowledge infrastructure, and dependable engineering**. My current interests include local-first architecture, retrieval systems, semantic search, and modular tools.
 
