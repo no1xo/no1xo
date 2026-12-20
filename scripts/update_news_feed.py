@@ -39,44 +39,44 @@ FEEDS = [
 
 TOPIC_RULES = [
     ("Agents & Tool Use", [
-        r"\\bagents?\\b", r"\\bagentic\\b", r"agent[- ]mediated", r"agentcore",
+        r"\bagents?\b", r"\bagentic\b", r"agent[- ]mediated", r"agentcore",
         r"tool[- ]use", r"multi[- ]agent", r"autonomous agent", r"agentic coding",
         r"orchestrat", r"agent harness",
     ]),
     ("AI Safety & Evaluation", [
-        r"\\bsafety\\b", r"\\bsafe\\b", r"alignment", r"evaluation", r"benchmark",
+        r"\bsafety\b", r"\bsafe\b", r"alignment", r"evaluation", r"benchmark",
         r"human oversight", r"refusal", r"guardrail", r"red[- ]team", r"watermark",
         r"robustness", r"unlearn", r"content authenticity", r"privacy at risk",
     ]),
     ("Robotics & Embodied AI", [
-        r"robot", r"embodied", r"manipulation", r"navigation", r"\\bslam\\b",
+        r"robot", r"embodied", r"manipulation", r"navigation", r"\bslam\b",
         r"autonomous driv", r"physical environment", r"world model",
     ]),
     ("Speech & Audio", [
-        r"speech", r"\\basr\\b", r"audio", r"transcri", r"text[- ]to[- ]speech",
-        r"\\bvoice\\b", r"spoken language",
+        r"speech", r"\basr\b", r"audio", r"transcri", r"text[- ]to[- ]speech",
+        r"\bvoice\b", r"spoken language",
     ]),
     ("Multimodal & Vision", [
-        r"multimodal", r"\\bvision\\b", r"\\bimage(s)?\\b", r"video",
+        r"multimodal", r"\bvision\b", r"\bimage(s)?\b", r"video",
         r"visual", r"diffusion", r"segmentation", r"image generator",
     ]),
     ("NLP & Language", [
-        r"\\bnlp\\b", r"linguistic", r"language technolog", r"machine translation",
+        r"\bnlp\b", r"linguistic", r"language technolog", r"machine translation",
         r"multilingual", r"lexical", r"treebank", r"dependency parsing",
         r"semantic centrality", r"token stream",
     ]),
     ("ML Systems & Efficiency", [
         r"inference", r"efficien", r"quantiz", r"distill", r"scaling law",
         r"low[- ]rank", r"distributed", r"gpu", r"kernel", r"latency",
-        r"model specializer", r"small model", r"\\b(cost|costs)\\b",
-        r"\\btraining\\b", r"fine[- ]tun", r"\\blora\\b",
+        r"model specializer", r"small model", r"\b(cost|costs)\b",
+        r"\btraining\b", r"fine[- ]tun", r"\blora\b",
     ]),
     ("LLMs & Foundation Models", [
-        r"\\bllm(s)?\\b", r"large language model", r"foundation model",
-        r"\\bgpt\\b", r"\\bgemini\\b", r"\\bqwen\\b", r"\\bmistral\\b",
-        r"\\bglm\\b", r"nemotron", r"\\bgemma\\b", r"chatgpt",
+        r"\bllm(s)?\b", r"large language model", r"foundation model",
+        r"\bgpt\b", r"\bgemini\b", r"\bqwen\b", r"\bmistral\b",
+        r"\bglm\b", r"nemotron", r"\bgemma\b", r"chatgpt",
         r"reasoning", r"reinforcement learning", r"language model",
-        r"embedding", r"\\btransformer(s)?\\b",
+        r"embedding", r"\btransformer(s)?\b",
     ]),
 ]
 
