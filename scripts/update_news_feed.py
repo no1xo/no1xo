@@ -50,6 +50,13 @@ def canonical_https(url: str) -> str:
     if url.startswith("//"):
         url = "https:" + url
     parsed = urlsplit(url)
+    if parsed.scheme == "http" and parsed.hostname in {"jmlr.org", "www.jmlr.org"}:
+        url = "https://" + parsed.netloc + parsed.path
+        if parsed.query:
+            url += "?" + parsed.query
+        if parsed.fragment:
+            url += "#" + parsed.fragment
+        parsed = urlsplit(url)
     if parsed.scheme != "https" or not parsed.netloc:
         return ""
     return url
