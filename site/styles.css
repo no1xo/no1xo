@@ -65,3 +65,23 @@
 .paper-controls input::placeholder{color:#91a7bb;opacity:1}
 .feed-status{color:#b2c6d8}
 .paper-empty{color:#c3d2df;border-color:#45647c}
+
+
+/* Official research and AI source index */
+.news-desk{margin-top:54px;padding-top:28px;border-top:1px solid #28445d}
+.news-heading{margin:0 0 18px}
+.news-heading h3{font-size:23px;letter-spacing:-.04em;margin:7px 0 4px}
+.news-heading p{font-size:11px;color:#bdcddd;margin:0}
+.news-toolbar{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 14px}
+.news-filter{border:1px solid #36546d;background:#0b1b2c;color:#c2d0de;border-radius:4px;padding:8px 11px;font:9px var(--mono);cursor:pointer}
+.news-filter:hover,.news-filter.active{border-color:#397f9a;background:#103047;color:#a6f0f8}
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.news-item{min-width:0;padding:15px 17px;background:#0b1b2c;border:1px solid #31516b;border-radius:6px;display:flex;flex-direction:column;gap:10px}
+.news-meta{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.news-group{font:8px var(--mono);letter-spacing:.06em;color:#a6f0f8}
+.news-date{font:9px var(--mono);color:#b5c7d8;white-space:nowrap}
+.news-title{font-size:13px;line-height:1.55;font-weight:700;color:#f4f8fc;overflow-wrap:anywhere}
+.news-title:hover{color:#8ce8f5;text-decoration:underline}
+.news-source{margin-top:auto;padding-top:8px;border-top:1px solid #203b52;font:9px var(--mono);color:#a9bfd2}
+.news-policy{margin-top:14px}
+@media(max-width:560px){.news-grid{grid-template-columns:1fr}.news-heading{align-items:flex-start}}
