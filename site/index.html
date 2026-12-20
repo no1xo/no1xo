@@ -48,16 +48,12 @@
 
     <section class="ticker" aria-label="Areas of focus"><div class="ticker-track"><span>LOCAL-FIRST SYSTEMS</span><b>✳</b><span>SEMANTIC RETRIEVAL</span><b>✳</b><span>KNOWLEDGE INFRASTRUCTURE</span><b>✳</b><span>RELIABLE SOFTWARE</span><b>✳</b><span>LOCAL-FIRST SYSTEMS</span><b>✳</b><span>SEMANTIC RETRIEVAL</span></div></section>
 
-    <section class="section wrap" id="systems">
-      <div class="section-head"><div><div class="eyebrow">01 / SYSTEMS THINKING</div><h2>From raw information<br>to useful intelligence.</h2></div><p class="section-note">A systems view of the work: ingest, structure, retrieve, and deliver — with clear boundaries and durable data.</p></div>
-      <div class="architecture"><img src="assets/knowledge-architecture.svg" alt="Knowledge systems architecture: sources, index, retrieval, applications, and a local-first data layer"></div>
-      <div class="system-tags"><span>01 — INGESTION</span><span>02 — INDEXING</span><span>03 — RETRIEVAL</span><span>04 — APPLICATION</span></div>
-    </section>
-
-
     <section class="section research-section" id="research">
       <div class="wrap">
         <div class="section-head research-heading"><div><div class="eyebrow">02 / RESEARCH DESK · ARXIV</div><h2>Reading the frontier.<br><span class="gradient">Separating signal from noise.</span></h2></div><p class="section-note">A continuously refreshed reading list across AI, machine learning, language, vision, and robotics. Primary-source links first; interpretation stays explicit.</p></div>
+        <div class="papers-header"><div><div class="eyebrow">PRIMARY SOURCES</div><h3>Latest papers</h3><p>Recent submissions from selected arXiv research categories.</p></div><div class="feed-status"><span class="live-dot"></span><span id="feed-updated">Loading research feed…</span></div></div>
+        <div class="paper-controls"><label class="paper-search-label" for="paper-search">SEARCH PAPERS</label><input id="paper-search" type="search" placeholder="Title, author, abstract…" autocomplete="off"><div class="paper-filters" role="group" aria-label="Filter papers"><button class="filter-button active" data-filter="All" type="button">All</button><button class="filter-button" data-filter="Agents" type="button">Agents</button><button class="filter-button" data-filter="Reasoning" type="button">Reasoning</button><button class="filter-button" data-filter="Multimodal" type="button">Multimodal</button><button class="filter-button" data-filter="Retrieval & RAG" type="button">RAG & memory</button><button class="filter-button" data-filter="Efficiency" type="button">Efficiency</button><button class="filter-button" data-filter="Robotics" type="button">Robotics</button><button class="filter-button" data-filter="Machine Learning" type="button">ML</button></div></div>
+        <div class="paper-grid" id="paper-grid" aria-live="polite"><div class="paper-empty">Retrieving the latest papers from the curated arXiv feed…</div></div>
         <div class="trend-intro"><div><span class="live-dot"></span><span class="eyebrow">RESEARCH AREAS TO WATCH</span></div><span class="trend-disclaimer">Curated themes · not a popularity ranking</span></div>
         <div class="trend-grid">
           <article class="trend-card"><span class="trend-number">01</span><h3>Agentic systems</h3><p>Tool use, planning, long-running tasks, memory, and the evaluation of agents in real environments.</p><span class="trend-foot">ORCHESTRATION / RELIABILITY</span></article>
@@ -67,13 +63,17 @@
           <article class="trend-card"><span class="trend-number">05</span><h3>Efficient intelligence</h3><p>Inference cost, compact models, quantization, distillation, and architectures that make deployment practical.</p><span class="trend-foot">EFFICIENCY / SYSTEMS</span></article>
           <article class="trend-card"><span class="trend-number">06</span><h3>Embodied AI</h3><p>Connecting perception and decision-making to robotics, navigation, manipulation, and physical environments.</p><span class="trend-foot">ROBOTICS / WORLD MODELS</span></article>
         </div>
-        <div class="papers-header"><div><div class="eyebrow">PRIMARY SOURCES</div><h3>Latest papers</h3><p>Recent submissions from selected arXiv research categories.</p></div><div class="feed-status"><span class="live-dot"></span><span id="feed-updated">Loading research feed…</span></div></div>
-        <div class="paper-controls"><label class="paper-search-label" for="paper-search">SEARCH PAPERS</label><input id="paper-search" type="search" placeholder="Title, author, abstract…" autocomplete="off"><div class="paper-filters" role="group" aria-label="Filter papers"><button class="filter-button active" data-filter="All" type="button">All</button><button class="filter-button" data-filter="Agents" type="button">Agents</button><button class="filter-button" data-filter="Reasoning" type="button">Reasoning</button><button class="filter-button" data-filter="Multimodal" type="button">Multimodal</button><button class="filter-button" data-filter="Retrieval & RAG" type="button">RAG & memory</button><button class="filter-button" data-filter="Efficiency" type="button">Efficiency</button><button class="filter-button" data-filter="Robotics" type="button">Robotics</button><button class="filter-button" data-filter="Machine Learning" type="button">ML</button></div></div>
-        <div class="paper-grid" id="paper-grid" aria-live="polite"><div class="paper-empty">Retrieving the latest papers from the curated arXiv feed…</div></div>
         <div class="research-source"><span>DATA: arXiv Atom feed · cs.AI / cs.LG / cs.CL / cs.CV / cs.RO / stat.ML</span><a href="https://arxiv.org" target="_blank" rel="noreferrer">Browse arXiv ↗</a></div>
         <p class="research-method">The feed is refreshed daily by GitHub Actions. Titles, authors, abstracts, dates, and links come from arXiv. Topic labels are lightweight keyword-based groupings; they are not peer review, quality scores, or claims of scientific consensus.</p>
       </div>
     </section>
+    <section class="section wrap" id="systems">
+      <div class="section-head"><div><div class="eyebrow">01 / SYSTEMS THINKING</div><h2>From raw information<br>to useful intelligence.</h2></div><p class="section-note">A systems view of the work: ingest, structure, retrieve, and deliver — with clear boundaries and durable data.</p></div>
+      <div class="architecture"><img src="assets/knowledge-architecture.svg" alt="Knowledge systems architecture: sources, index, retrieval, applications, and a local-first data layer"></div>
+      <div class="system-tags"><span>01 — INGESTION</span><span>02 — INDEXING</span><span>03 — RETRIEVAL</span><span>04 — APPLICATION</span></div>
+    </section>
+
+
     <section class="section work-section" id="work"><div class="wrap">
       <div class="section-head"><div><div class="eyebrow">02 / SELECTED WORK</div><h2>Projects with a purpose.</h2></div><p class="section-note">A selection of repositories exploring knowledge systems, data, robotics, and software engineering.</p></div>
       <div class="project-grid">
