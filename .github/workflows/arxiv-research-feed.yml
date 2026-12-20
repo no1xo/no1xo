@@ -1,6 +1,14 @@
 name: Refresh research and AI technology feeds
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_arxiv_feed.py"
+      - "scripts/update_news_feed.py"
+      - ".github/workflows/arxiv-research-feed.yml"
+      - "site/index.html"
+      - "site/styles.css"
   schedule:
     - cron: "23 6 * * *"
   workflow_dispatch:
