@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T00:51:01.135426+00:00",
-  "updated": "2026-12-20T00:51:01.135426+00:00",
+  "generated_at": "2026-12-20T00:51:29.302817+00:00",
+  "updated": "2026-12-20T00:51:29.302817+00:00",
   "source_count": 13,
   "item_count": 70,
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
@@ -339,24 +339,6 @@
       "source_url": "https://research.google/blog/rss/"
     },
     {
-      "id": "f2fa605e58ec3ccf",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source": "Google DeepMind",
-      "group": "AI labs",
-      "published": "2026-12-16T20:03:38+00:00",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source_url": "https://deepmind.google/blog/rss.xml"
-    },
-    {
-      "id": "ec20092f3711ddfa",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "source": "Google DeepMind",
-      "group": "AI labs",
-      "published": "2026-12-16T16:00:35+00:00",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source_url": "https://deepmind.google/blog/rss.xml"
-    },
-    {
       "id": "ebba7d7b1d91adf3",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "source": "Google AI",
@@ -393,15 +375,6 @@
       "source_url": "https://research.google/blog/rss/"
     },
     {
-      "id": "6b2e7b3a5c370fec",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "source": "Google DeepMind",
-      "group": "AI labs",
-      "published": "2026-12-15T18:01:30+00:00",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source_url": "https://deepmind.google/blog/rss.xml"
-    },
-    {
       "id": "472a13cd5b8ace52",
       "title": "A more helpful creative agent in Google Flow",
       "source": "Google AI",
@@ -411,15 +384,6 @@
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
     },
     {
-      "id": "eae2e5f8a61966bb",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "source": "Google DeepMind",
-      "group": "AI labs",
-      "published": "2026-12-15T17:53:30+00:00",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source_url": "https://deepmind.google/blog/rss.xml"
-    },
-    {
       "id": "d479c9a88cf52121",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "source": "Google AI",
@@ -427,15 +391,6 @@
       "published": "2026-12-15T17:30:00+00:00",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
-    },
-    {
-      "id": "5efddc4eda891ef0",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "source": "Google DeepMind",
-      "group": "AI labs",
-      "published": "2026-12-15T09:55:26+00:00",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source_url": "https://deepmind.google/blog/rss.xml"
     },
     {
       "id": "aaecc70a8be937eb",
@@ -492,15 +447,6 @@
       "source_url": "https://research.google/blog/rss/"
     },
     {
-      "id": "34c9d7b5e73b0d86",
-      "title": "Easing power grid congestion",
-      "source": "Google DeepMind",
-      "group": "AI labs",
-      "published": "2026-12-11T14:59:34+00:00",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source_url": "https://deepmind.google/blog/rss.xml"
-    },
-    {
       "id": "596762f30636b0c9",
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "source": "Microsoft Research",
@@ -508,15 +454,6 @@
       "published": "2026-12-11T02:00:19+00:00",
       "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
       "source_url": "https://www.microsoft.com/en-us/research/feed/"
-    },
-    {
-      "id": "6aa30f785d4a7dc8",
-      "title": "Accurate, robust transcription for real-world audio",
-      "source": "Google DeepMind",
-      "group": "AI labs",
-      "published": "2026-12-10T17:06:40+00:00",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source_url": "https://deepmind.google/blog/rss.xml"
     },
     {
       "id": "fc1290c87b37f21e",
@@ -634,6 +571,69 @@
       "published": "2026-12-02T05:19:19+00:00",
       "url": "https://mistral.ai/news/glm-5-4/",
       "source_url": "https://mistral.ai/news/rss"
+    },
+    {
+      "id": "9e45f8192bad7237",
+      "title": "Voxtral Transcribe 3: Under the hood.",
+      "source": "Mistral AI",
+      "group": "AI labs",
+      "published": "2026-12-01T12:00:23+00:00",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "source_url": "https://mistral.ai/news/rss"
+    },
+    {
+      "id": "b87677b6ad6745b1",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "source": "Microsoft Research",
+      "group": "AI labs",
+      "published": "2026-11-30T17:00:54+00:00",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source_url": "https://www.microsoft.com/en-us/research/feed/"
+    },
+    {
+      "id": "09bd3b0c4b550536",
+      "title": "Introducing Mistral Multimodal Embed",
+      "source": "Mistral AI",
+      "group": "AI labs",
+      "published": "2026-11-30T12:00:18+00:00",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source_url": "https://mistral.ai/news/rss"
+    },
+    {
+      "id": "46af5006ff7ddd91",
+      "title": "Can AI help build a healthier future?",
+      "source": "Microsoft Research",
+      "group": "AI labs",
+      "published": "2026-11-17T16:52:17+00:00",
+      "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+      "source_url": "https://www.microsoft.com/en-us/research/feed/"
+    },
+    {
+      "id": "97087fe3c15c5fa6",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "source": "Microsoft Research",
+      "group": "AI labs",
+      "published": "2026-11-16T17:01:35+00:00",
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "source_url": "https://www.microsoft.com/en-us/research/feed/"
+    },
+    {
+      "id": "16dbc3338bdcccff",
+      "title": "Microsoft Research Focus – Edition #98",
+      "source": "Microsoft Research",
+      "group": "AI labs",
+      "published": "2026-11-12T21:31:57+00:00",
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+      "source_url": "https://www.microsoft.com/en-us/research/feed/"
+    },
+    {
+      "id": "e1742b0ed40ea563",
+      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+      "source": "Microsoft Research",
+      "group": "AI labs",
+      "published": "2026-11-10T20:52:56+00:00",
+      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+      "source_url": "https://www.microsoft.com/en-us/research/feed/"
     }
   ]
 }
