@@ -20,14 +20,14 @@ PER_SOURCE_LIMIT = 7
 TOTAL_LIMIT = 70
 
 FEEDS = [
-    {"name": "Journal of Machine Learning Research", "group": "Academic publications", "url": "https://www.jmlr.org/jmlr.xml"},
+    {"name": "Journal of Machine Learning Research", "group": "Academic publications", "url": "https://jmlr.org/jmlr.xml"},
     {"name": "Proceedings of Machine Learning Research", "group": "Academic publications", "url": "https://proceedings.mlr.press/feed"},
-    {"name": "NeurIPS", "group": "Academic publications", "url": "https://blog.neurips.cc/feed"},
-    {"name": "ICLR", "group": "Academic publications", "url": "https://blog.iclr.cc/feed"},
     {"name": "Berkeley AI Research", "group": "Academic research", "url": "https://bair.berkeley.edu/blog/feed.xml"},
     {"name": "MIT News · AI", "group": "Academic research", "url": "https://news.mit.edu/rss/topic/artificial-intelligence2"},
     {"name": "OpenAI", "group": "AI labs", "url": "https://openai.com/news/rss.xml"},
     {"name": "Google DeepMind", "group": "AI labs", "url": "https://deepmind.google/blog/rss.xml"},
+    {"name": "Google AI", "group": "AI labs", "url": "https://blog.google/innovation-and-ai/technology/ai/rss/"},
+    {"name": "Mistral AI", "group": "AI labs", "url": "https://mistral.ai/news/rss"},
     {"name": "Google Research", "group": "AI labs", "url": "https://research.google/blog/rss/"},
     {"name": "Microsoft Research", "group": "AI labs", "url": "https://www.microsoft.com/en-us/research/feed/"},
     {"name": "Hugging Face", "group": "Open-source & developer", "url": "https://huggingface.co/blog/feed.xml"},
@@ -71,7 +71,10 @@ def parse_date(value: str) -> str:
 def parse_feed(feed: dict) -> list[dict]:
     request = urllib.request.Request(
         feed["url"],
-        headers={"User-Agent": "no1xo-research-desk/1.0 (+https://github.com/no1xo/no1xo)"},
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; no1xo-research-desk/1.0; +https://github.com/no1xo/no1xo)",
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        },
     )
     with urllib.request.urlopen(request, timeout=25) as response:
         root = ET.fromstring(response.read())
@@ -113,9 +116,12 @@ def main() -> None:
     for feed in FEEDS:
         try:
             items = parse_feed(feed)
-            collected.extend(items)
-            successful += 1
-            print(f"OK {feed['name']}: {len(items)} items")
+            if items:
+                collected.extend(items)
+                successful += 1
+                print(f"OK {feed['name']}: {len(items)} items")
+            else:
+                print(f"WARN {feed['name']}: feed parsed but contained no usable HTTPS entries")
         except Exception as error:
             print(f"WARN {feed['name']}: {type(error).__name__}: {error}")
 
