@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T12:32:18.227850+00:00",
-  "updated": "2026-12-20T12:32:18.227850+00:00",
-  "source_count": 13,
-  "item_count": 52,
+  "generated_at": "2026-12-20T12:43:59.627576+00:00",
+  "updated": "2026-12-20T12:43:59.627576+00:00",
+  "source_count": 14,
+  "item_count": 56,
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "items": [
     {
@@ -283,6 +283,42 @@
       "published": "2026-12-14T08:00:00+00:00",
       "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
       "source_url": "https://bair.berkeley.edu/blog/feed.xml"
+    },
+    {
+      "id": "4affdedc544fbbfe",
+      "title": "Ablation of Linguistic Features in the Lexical Complexity of Public Texts in Spanish",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "published": "2026-12-14T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.cleartext-1.11/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
+    },
+    {
+      "id": "88ea7d8225f167d9",
+      "title": "Automatic Speech Recognition for Tundra Nenets: an exploratory study with limited transcribed data",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "published": "2026-12-14T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.iwclul-1.6/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
+    },
+    {
+      "id": "3a5e012a73f4583c",
+      "title": "Beyond dictionary forms: Inflection and semantic centrality in Finnish bird networks",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "published": "2026-12-14T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.iwclul-1.22/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
+    },
+    {
+      "id": "55c82c2ba01c221b",
+      "title": "Creating a South Sámi Treebank and a rule-based dependency tool: How can we identify copula drop, conjunction drop and subject infinitives?",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "published": "2026-12-14T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.iwclul-1.4/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
     },
     {
       "id": "eb467ee069141ee3",
