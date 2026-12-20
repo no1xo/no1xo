@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-20T12:51:02.269699+00:00",
-  "updated": "2026-12-20T12:51:02.269699+00:00",
+  "generated_at": "2026-12-20T12:52:28.820714+00:00",
+  "updated": "2026-12-20T12:52:28.820714+00:00",
   "source_count": 14,
   "item_count": 56,
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
+  "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
     {
       "id": "64e711f047d971ae",
