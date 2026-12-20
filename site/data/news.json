@@ -1,8 +1,11 @@
 {
-  "generated_at": "2026-12-20T12:52:28.820714+00:00",
-  "updated": "2026-12-20T12:52:28.820714+00:00",
-  "source_count": 14,
-  "item_count": 56,
+  "generated_at": "2026-12-20T13:05:55.935619+00:00",
+  "updated": "2026-12-20T13:05:55.935619+00:00",
+  "source_count": 13,
+  "item_count": 52,
+  "failed_sources": [
+    "Proceedings of Machine Learning Research"
+  ],
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
@@ -525,47 +528,6 @@
       "published": "",
       "url": "https://jmlr.org/papers/v27/25-2787.html",
       "source_url": "https://jmlr.org/jmlr.xml"
-    },
-    {
-      "id": "184669bcc5e57684",
-      "title": "v1",
-      "source": "Proceedings of Machine Learning Research",
-      "group": "Academic publications",
-      "topic": "General AI Research",
-      "published": "",
-      "url": "https://proceedings.mlr.press/v1",
-      "source_url": "https://proceedings.mlr.press/feed"
-    },
-    {
-      "id": "0a01bdebe93a9aa1",
-      "title": "v2",
-      "source": "Proceedings of Machine Learning Research",
-      "group": "Academic publications",
-      "topic": "General AI Research",
-      "published": "",
-      "url": "https://proceedings.mlr.press/v2",
-      "source_url": "https://proceedings.mlr.press/feed"
-    },
-    {
-      "id": "ac6631ef311cc976",
-      "title": "v3",
-      "source": "Proceedings of Machine Learning Research",
-      "group": "Academic publications",
-      "topic": "General AI Research",
-      "published": "",
-      "url": "https://proceedings.mlr.press/v3",
-      "source_url": "https://proceedings.mlr.press/feed"
-    },
-    {
-      "id": "72147749fba500f7",
-      "title": "v4",
-      "source": "Proceedings of Machine Learning Research",
-      "group": "Academic publications",
-      "topic": "General AI Research",
-      "published": "",
-      "url": "https://proceedings.mlr.press/v4",
-      "source_url": "https://proceedings.mlr.press/feed"
     }
-  ],
-  "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item."
+  ]
 }
