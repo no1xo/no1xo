@@ -8,7 +8,7 @@ class TopicClassifierTests(unittest.TestCase):
         self.assertEqual(classify_topic("Measuring human oversight of agent-mediated AI research"), "Agents & Tool Use")
 
     def test_safety_and_evaluation(self):
-        self.assertEqual(classify_topic("A training-based defense against model refusal removal"), "AI Safety & Evaluation")
+        self.assertEqual(classify_topic("Small model edits can remove AI refusal behavior, but a training-based defense persists"), "AI Safety & Evaluation")
 
     def test_robotics(self):
         self.assertEqual(classify_topic("Learning manipulation policies for embodied robotics"), "Robotics & Embodied AI")
@@ -17,7 +17,7 @@ class TopicClassifierTests(unittest.TestCase):
         self.assertEqual(classify_topic("Automatic Speech Recognition for low-resource languages"), "Speech & Audio")
 
     def test_multimodal_vision(self):
-        self.assertEqual(classify_topic("Image generation with diffusion models"), "Multimodal & Vision")
+        self.assertEqual(classify_topic("Image generation with native text rendering"), "Multimodal & Vision")
 
     def test_nlp(self):
         self.assertEqual(classify_topic("Linguistic features in lexical complexity"), "NLP & Language")
@@ -27,6 +27,9 @@ class TopicClassifierTests(unittest.TestCase):
 
     def test_foundation_models(self):
         self.assertEqual(classify_topic("Introducing GLM 5.4 on Amazon Bedrock"), "LLMs & Foundation Models")
+
+    def test_llm_fine_tuning(self):
+        self.assertEqual(classify_topic("Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch"), "LLMs & Foundation Models")
 
     def test_fallback(self):
         self.assertEqual(classify_topic("A new research announcement"), "General AI Research")
