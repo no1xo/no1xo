@@ -13,6 +13,10 @@ on:
     - cron: "23 6 * * *"
   workflow_dispatch:
 
+concurrency:
+  group: research-feed-refresh
+  cancel-in-progress: false
+
 permissions:
   contents: write
   pages: write
@@ -57,4 +61,32 @@ jobs:
           git add site/data/papers.json site/data/news.json
           git commit -m "chore: refresh research and AI technology feeds"
           git push
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout updated main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy updated portfolio
+        id: deployment
+        uses: actions/deploy-pages@v4
 
