@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:46:30.258514+00:00",
-  "updated": "2026-12-20T13:46:30.258514+00:00",
+  "generated_at": "2026-12-21T15:40:46.792808+00:00",
+  "updated": "2026-12-21T15:40:46.792808+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -9,6 +9,36 @@
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
+    {
+      "id": "9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-21T14:00:00+00:00",
+      "url": "https://openai.com/index/voyager",
+      "source_url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "LLMs & Foundation Models",
+      "published": "2026-12-21T06:00:00+00:00",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source_url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-21T05:44:00+00:00",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source_url": "https://openai.com/news/rss.xml"
+    },
     {
       "id": "64e711f047d971ae",
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -100,26 +130,6 @@
       "source_url": "https://openai.com/news/rss.xml"
     },
     {
-      "id": "88243b2551bd3a7b",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-18T08:00:00+00:00",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source_url": "https://openai.com/news/rss.xml"
-    },
-    {
-      "id": "59a3bc9939b05d6b",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "Multimodal & Vision",
-      "published": "2026-12-18T08:00:00+00:00",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source_url": "https://openai.com/news/rss.xml"
-    },
-    {
       "id": "bfb1dfb3f52ab1a9",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "source": "Hugging Face",
@@ -128,16 +138,6 @@
       "published": "2026-12-18T05:00:13+00:00",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "source_url": "https://huggingface.co/blog/feed.xml"
-    },
-    {
-      "id": "5bd559d3620895a8",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-18T00:00:00+00:00",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source_url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "69748ed582278ac1",
