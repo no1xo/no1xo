@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T15:40:46.792808+00:00",
-  "updated": "2026-12-21T15:40:46.792808+00:00",
+  "generated_at": "2026-12-22T14:16:13.023419+00:00",
+  "updated": "2026-12-22T14:16:13.023419+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -9,6 +9,106 @@
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
+    {
+      "id": "253530a76ce893de",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "source": "MIT News · AI",
+      "group": "Academic research",
+      "topic": "General AI Research",
+      "published": "2026-12-22T10:00:00+00:00",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+      "id": "b525f0f8cc38feb0",
+      "title": "Hardening Neural Networks for Space",
+      "source": "Berkeley AI Research",
+      "group": "Academic research",
+      "topic": "General AI Research",
+      "published": "2026-12-21T21:30:00+00:00",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "source_url": "https://bair.berkeley.edu/blog/feed.xml"
+    },
+    {
+      "id": "35b22862b4a6296d",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-21T21:20:55+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "3486b989550363b7",
+      "title": "Learning Continually from Inference Compute",
+      "source": "Berkeley AI Research",
+      "group": "Academic research",
+      "topic": "ML Systems & Efficiency",
+      "published": "2026-12-21T20:54:00+00:00",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "source_url": "https://bair.berkeley.edu/blog/feed.xml"
+    },
+    {
+      "id": "708bcd28bf9e0c8d",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "General AI Research",
+      "published": "2026-12-21T19:58:28+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "9e543fcbff617f40",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-21T19:48:44+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "5dd253c9fad53f41",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "General AI Research",
+      "published": "2026-12-21T19:01:49+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "67626c11204e8ab4",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face",
+      "group": "Open-source & developer",
+      "topic": "General AI Research",
+      "published": "2026-12-21T18:12:39+00:00",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "id": "52890464b930b8e6",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-21T17:08:49+00:00",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source_url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "id": "71e961dcc15b7cd5",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "source": "Google AI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-21T16:00:00+00:00",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
+    },
     {
       "id": "9935b53850acd722",
       "title": "Introducing OpenAI Voyager",
@@ -40,6 +140,56 @@
       "source_url": "https://openai.com/news/rss.xml"
     },
     {
+      "id": "a78aadb05046fab1",
+      "title": "A Multilingual Evaluation of LLM-Based High-School Mathematics Assistance Across Indian Languages",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "topic": "AI Safety & Evaluation",
+      "published": "2026-12-21T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.aacl-long.283/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
+    },
+    {
+      "id": "22f97dc1adc3b559",
+      "title": "A Reliability Audit of Aggregated MTEB Scores: Coverage Asymmetry and Language-Specific Rank Inversions Across 17 Languages",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "topic": "General AI Research",
+      "published": "2026-12-21T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.aacl-long.288/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
+    },
+    {
+      "id": "06debc24d362cb30",
+      "title": "Auditing Bias Detection Under Source Shift: A Source-Aware Benchmark and Evaluation Protocol",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "topic": "AI Safety & Evaluation",
+      "published": "2026-12-21T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.aacl-long.301/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
+    },
+    {
+      "id": "fe65781346a6d92d",
+      "title": "Auditing PEFT Claims: A Stability Probe Unifying Three LoRA-Variant Fragility Patterns",
+      "source": "ACL Anthology",
+      "group": "Academic publications",
+      "topic": "ML Systems & Efficiency",
+      "published": "2026-12-21T00:00:00+00:00",
+      "url": "https://aclanthology.org/2026.aacl-long.291/",
+      "source_url": "https://aclanthology.org/papers/index.xml"
+    },
+    {
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "LLMs & Foundation Models",
+      "published": "2026-12-21T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source_url": "https://openai.com/news/rss.xml"
+    },
+    {
       "id": "64e711f047d971ae",
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
       "source": "Google Research",
@@ -58,36 +208,6 @@
       "published": "2026-12-18T19:40:00+00:00",
       "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
       "source_url": "https://research.google/blog/rss/"
-    },
-    {
-      "id": "dcd3a2af1c52b163",
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-18T19:10:24+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-      "id": "8d3771b92a34df7c",
-      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "ML Systems & Efficiency",
-      "published": "2026-12-18T18:44:55+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-      "id": "d6c677e3b388cadc",
-      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-18T18:17:12+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
       "id": "8581291c60b6bb20",
@@ -120,26 +240,6 @@
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
     },
     {
-      "id": "88f5bfc0a828ea1a",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-18T11:30:00+00:00",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source_url": "https://openai.com/news/rss.xml"
-    },
-    {
-      "id": "bfb1dfb3f52ab1a9",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "Hugging Face",
-      "group": "Open-source & developer",
-      "topic": "Speech & Audio",
-      "published": "2026-12-18T05:00:13+00:00",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source_url": "https://huggingface.co/blog/feed.xml"
-    },
-    {
       "id": "69748ed582278ac1",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "source": "Hugging Face",
@@ -158,16 +258,6 @@
       "published": "2026-12-17T21:44:29+00:00",
       "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
       "source_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/"
-    },
-    {
-      "id": "9a9184967064f657",
-      "title": "Build and refine dashboards through conversation in AWS Quick",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "General AI Research",
-      "published": "2026-12-17T21:02:54+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
       "id": "b1fba7af952dba66",
@@ -200,16 +290,6 @@
       "source_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/"
     },
     {
-      "id": "ee706ac258555a12",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "source": "Hugging Face",
-      "group": "Open-source & developer",
-      "topic": "General AI Research",
-      "published": "2026-12-17T17:52:43+00:00",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source_url": "https://huggingface.co/blog/feed.xml"
-    },
-    {
       "id": "53ac09fdf54f9e72",
       "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
       "source": "NVIDIA Developer",
@@ -237,16 +317,6 @@
       "topic": "General AI Research",
       "published": "2026-12-17T17:00:00+00:00",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
-    },
-    {
-      "id": "5780ebee5f59eacf",
-      "title": "What artists taught us about creative tools in 2026",
-      "source": "Google AI",
-      "group": "AI labs",
-      "topic": "General AI Research",
-      "published": "2026-12-17T14:00:00+00:00",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
     },
     {
@@ -320,56 +390,6 @@
       "source_url": "https://bair.berkeley.edu/blog/feed.xml"
     },
     {
-      "id": "4affdedc544fbbfe",
-      "title": "Ablation of Linguistic Features in the Lexical Complexity of Public Texts in Spanish",
-      "source": "ACL Anthology",
-      "group": "Academic publications",
-      "topic": "NLP & Language",
-      "published": "2026-12-14T00:00:00+00:00",
-      "url": "https://aclanthology.org/2026.cleartext-1.11/",
-      "source_url": "https://aclanthology.org/papers/index.xml"
-    },
-    {
-      "id": "88ea7d8225f167d9",
-      "title": "Automatic Speech Recognition for Tundra Nenets: an exploratory study with limited transcribed data",
-      "source": "ACL Anthology",
-      "group": "Academic publications",
-      "topic": "Speech & Audio",
-      "published": "2026-12-14T00:00:00+00:00",
-      "url": "https://aclanthology.org/2026.iwclul-1.6/",
-      "source_url": "https://aclanthology.org/papers/index.xml"
-    },
-    {
-      "id": "3a5e012a73f4583c",
-      "title": "Beyond dictionary forms: Inflection and semantic centrality in Finnish bird networks",
-      "source": "ACL Anthology",
-      "group": "Academic publications",
-      "topic": "NLP & Language",
-      "published": "2026-12-14T00:00:00+00:00",
-      "url": "https://aclanthology.org/2026.iwclul-1.22/",
-      "source_url": "https://aclanthology.org/papers/index.xml"
-    },
-    {
-      "id": "55c82c2ba01c221b",
-      "title": "Creating a South Sámi Treebank and a rule-based dependency tool: How can we identify copula drop, conjunction drop and subject infinitives?",
-      "source": "ACL Anthology",
-      "group": "Academic publications",
-      "topic": "NLP & Language",
-      "published": "2026-12-14T00:00:00+00:00",
-      "url": "https://aclanthology.org/2026.iwclul-1.4/",
-      "source_url": "https://aclanthology.org/papers/index.xml"
-    },
-    {
-      "id": "eb467ee069141ee3",
-      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-      "source": "Berkeley AI Research",
-      "group": "Academic research",
-      "topic": "Multimodal & Vision",
-      "published": "2026-12-13T09:00:00+00:00",
-      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-      "source_url": "https://bair.berkeley.edu/blog/feed.xml"
-    },
-    {
       "id": "596762f30636b0c9",
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "source": "Microsoft Research",
@@ -378,26 +398,6 @@
       "published": "2026-12-11T02:00:19+00:00",
       "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
       "source_url": "https://www.microsoft.com/en-us/research/feed/"
-    },
-    {
-      "id": "fc1290c87b37f21e",
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "source": "MIT News · AI",
-      "group": "Academic research",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-10T05:00:00+00:00",
-      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-    },
-    {
-      "id": "e3da7edc78ad1d02",
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "source": "Berkeley AI Research",
-      "group": "Academic research",
-      "topic": "General AI Research",
-      "published": "2026-12-05T09:00:00+00:00",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "source_url": "https://bair.berkeley.edu/blog/feed.xml"
     },
     {
       "id": "5594ecef1d45da41",
