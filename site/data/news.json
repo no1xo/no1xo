@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T14:16:13.023419+00:00",
-  "updated": "2026-12-22T14:16:13.023419+00:00",
+  "generated_at": "2026-12-23T13:58:33.295477+00:00",
+  "updated": "2026-12-23T13:58:33.295477+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -10,6 +10,96 @@
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
     {
+      "id": "e702e41132f0761d",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-22T23:26:22+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "cf7617b3e5053b3a",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "General AI Research",
+      "published": "2026-12-22T23:03:22+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "3a8ca996351b1452",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-22T22:45:37+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "8045730627f53b74",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-22T21:40:14+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "bc00551f48e646dd",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "source": "MIT News · AI",
+      "group": "Academic research",
+      "topic": "General AI Research",
+      "published": "2026-12-22T20:15:00+00:00",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+      "id": "485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "LLMs & Foundation Models",
+      "published": "2026-12-22T19:00:00+00:00",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source_url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "id": "55a0adcd6d2da976",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "source": "Google Research",
+      "group": "AI labs",
+      "topic": "LLMs & Foundation Models",
+      "published": "2026-12-22T15:57:40+00:00",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "source_url": "https://research.google/blog/rss/"
+    },
+    {
+      "id": "3e5bf4c21d6822ce",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "Mistral AI",
+      "group": "AI labs",
+      "topic": "LLMs & Foundation Models",
+      "published": "2026-12-22T12:00:42+00:00",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source_url": "https://mistral.ai/news/rss"
+    },
+    {
+      "id": "bcb138e2775990be",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "AI Safety & Evaluation",
+      "published": "2026-12-22T12:00:00+00:00",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source_url": "https://openai.com/news/rss.xml"
+    },
+    {
       "id": "253530a76ce893de",
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "source": "MIT News · AI",
@@ -18,6 +108,16 @@
       "published": "2026-12-22T10:00:00+00:00",
       "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
       "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+      "id": "f0d10c2831494cc6",
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-22T00:00:00+00:00",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source_url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "b525f0f8cc38feb0",
@@ -30,16 +130,6 @@
       "source_url": "https://bair.berkeley.edu/blog/feed.xml"
     },
     {
-      "id": "35b22862b4a6296d",
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-21T21:20:55+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
       "id": "3486b989550363b7",
       "title": "Learning Continually from Inference Compute",
       "source": "Berkeley AI Research",
@@ -48,36 +138,6 @@
       "published": "2026-12-21T20:54:00+00:00",
       "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "source_url": "https://bair.berkeley.edu/blog/feed.xml"
-    },
-    {
-      "id": "708bcd28bf9e0c8d",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "General AI Research",
-      "published": "2026-12-21T19:58:28+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-      "id": "9e543fcbff617f40",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-21T19:48:44+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-      "id": "5dd253c9fad53f41",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "General AI Research",
-      "published": "2026-12-21T19:01:49+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
       "id": "67626c11204e8ab4",
@@ -120,26 +180,6 @@
       "source_url": "https://openai.com/news/rss.xml"
     },
     {
-      "id": "446ffdd3202a17c5",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-21T06:00:00+00:00",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source_url": "https://openai.com/news/rss.xml"
-    },
-    {
-      "id": "7686e777aa8296aa",
-      "title": "The next generation of game development",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "General AI Research",
-      "published": "2026-12-21T05:44:00+00:00",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "source_url": "https://openai.com/news/rss.xml"
-    },
-    {
       "id": "a78aadb05046fab1",
       "title": "A Multilingual Evaluation of LLM-Based High-School Mathematics Assistance Across Indian Languages",
       "source": "ACL Anthology",
@@ -178,16 +218,6 @@
       "published": "2026-12-21T00:00:00+00:00",
       "url": "https://aclanthology.org/2026.aacl-long.291/",
       "source_url": "https://aclanthology.org/papers/index.xml"
-    },
-    {
-      "id": "8d12fe1fc95325c9",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-21T00:00:00+00:00",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source_url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "64e711f047d971ae",
@@ -340,26 +370,6 @@
       "source_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/"
     },
     {
-      "id": "266182f0f7259897",
-      "title": "Building planetary resilience against disease outbreaks",
-      "source": "Google Research",
-      "group": "AI labs",
-      "topic": "General AI Research",
-      "published": "2026-12-16T21:50:44+00:00",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "source_url": "https://research.google/blog/rss/"
-    },
-    {
-      "id": "aaecc70a8be937eb",
-      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "source": "MIT News · AI",
-      "group": "Academic research",
-      "topic": "General AI Research",
-      "published": "2026-12-14T18:00:00+00:00",
-      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-    },
-    {
       "id": "a70ebebad4f48ceb",
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
       "source": "Microsoft Research",
@@ -417,16 +427,6 @@
       "topic": "AI Safety & Evaluation",
       "published": "2026-12-02T10:46:44+00:00",
       "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
-      "source_url": "https://mistral.ai/news/rss"
-    },
-    {
-      "id": "614aa61b7f699354",
-      "title": "Content authenticity and detection tools for generative AI transparency",
-      "source": "Mistral AI",
-      "group": "AI labs",
-      "topic": "AI Safety & Evaluation",
-      "published": "2026-12-02T10:43:32+00:00",
-      "url": "https://mistral.ai/news/content-authenticity/",
       "source_url": "https://mistral.ai/news/rss"
     },
     {
