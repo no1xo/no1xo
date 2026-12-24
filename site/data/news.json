@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T13:58:33.295477+00:00",
-  "updated": "2026-12-23T13:58:33.295477+00:00",
+  "generated_at": "2026-12-24T14:01:44.947019+00:00",
+  "updated": "2026-12-24T14:01:44.947019+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -10,44 +10,84 @@
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
     {
-      "id": "e702e41132f0761d",
-      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "id": "99bfe6a1aca0fd4c",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
       "source": "AWS Machine Learning",
       "group": "Open-source & developer",
       "topic": "Agents & Tool Use",
-      "published": "2026-12-22T23:26:22+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "published": "2026-12-24T01:38:04+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
-      "id": "cf7617b3e5053b3a",
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "id": "6c60bc4d4c641e9d",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
       "source": "AWS Machine Learning",
       "group": "Open-source & developer",
       "topic": "General AI Research",
-      "published": "2026-12-22T23:03:22+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "published": "2026-12-23T23:54:25+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
-      "id": "3a8ca996351b1452",
-      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "id": "5576c234f354a465",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
       "source": "AWS Machine Learning",
       "group": "Open-source & developer",
       "topic": "Agents & Tool Use",
-      "published": "2026-12-22T22:45:37+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "published": "2026-12-23T21:52:19+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
-      "id": "8045730627f53b74",
-      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "id": "172b42babdbafe5f",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
       "source": "AWS Machine Learning",
       "group": "Open-source & developer",
       "topic": "Agents & Tool Use",
-      "published": "2026-12-22T21:40:14+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "published": "2026-12-23T16:21:50+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "7d56e53af66c6f03",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "source": "Google Research",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-23T15:21:10+00:00",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "source_url": "https://research.google/blog/rss/"
+    },
+    {
+      "id": "88635918003d7bd6",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "source": "MIT News · AI",
+      "group": "Academic research",
+      "topic": "General AI Research",
+      "published": "2026-12-23T14:40:00+00:00",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "title": "Animating worlds",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/animating-worlds",
+      "source_url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "bc00551f48e646dd",
@@ -110,16 +150,6 @@
       "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
     },
     {
-      "id": "f0d10c2831494cc6",
-      "title": "Opening an OpenAI Office in Canada",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "General AI Research",
-      "published": "2026-12-22T00:00:00+00:00",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source_url": "https://openai.com/news/rss.xml"
-    },
-    {
       "id": "b525f0f8cc38feb0",
       "title": "Hardening Neural Networks for Space",
       "source": "Berkeley AI Research",
@@ -168,16 +198,6 @@
       "published": "2026-12-21T16:00:00+00:00",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
-    },
-    {
-      "id": "9935b53850acd722",
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI",
-      "group": "AI labs",
-      "topic": "General AI Research",
-      "published": "2026-12-21T14:00:00+00:00",
-      "url": "https://openai.com/index/voyager",
-      "source_url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "a78aadb05046fab1",
@@ -240,16 +260,6 @@
       "source_url": "https://research.google/blog/rss/"
     },
     {
-      "id": "8581291c60b6bb20",
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "source": "Google Research",
-      "group": "AI labs",
-      "topic": "ML Systems & Efficiency",
-      "published": "2026-12-18T16:53:57+00:00",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-      "source_url": "https://research.google/blog/rss/"
-    },
-    {
       "id": "74bd76d907156f1c",
       "title": "Concerto Biosciences is tapping into the power of microbial communities",
       "source": "MIT News · AI",
@@ -288,16 +298,6 @@
       "published": "2026-12-17T21:44:29+00:00",
       "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
       "source_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/"
-    },
-    {
-      "id": "b1fba7af952dba66",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "source": "MIT News · AI",
-      "group": "Academic research",
-      "topic": "General AI Research",
-      "published": "2026-12-17T21:00:00+00:00",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
     },
     {
       "id": "26040c66e29ca444",
