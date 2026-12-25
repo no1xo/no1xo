@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T14:01:44.947019+00:00",
-  "updated": "2026-12-24T14:01:44.947019+00:00",
+  "generated_at": "2026-12-25T13:58:51.780418+00:00",
+  "updated": "2026-12-25T13:58:51.780418+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -9,6 +9,16 @@
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
+    {
+      "id": "a5cd8b4c35bb8569",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "source": "MIT News · AI",
+      "group": "Academic research",
+      "topic": "General AI Research",
+      "published": "2026-12-24T16:40:00+00:00",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
     {
       "id": "99bfe6a1aca0fd4c",
       "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
@@ -258,16 +268,6 @@
       "published": "2026-12-18T19:40:00+00:00",
       "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
       "source_url": "https://research.google/blog/rss/"
-    },
-    {
-      "id": "74bd76d907156f1c",
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
-      "source": "MIT News · AI",
-      "group": "Academic research",
-      "topic": "General AI Research",
-      "published": "2026-12-18T16:00:00+00:00",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
     },
     {
       "id": "5deaeedc4f145dbf",
