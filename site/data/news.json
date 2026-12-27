@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T13:22:04.349003+00:00",
-  "updated": "2026-12-26T13:22:04.349003+00:00",
+  "generated_at": "2026-12-27T13:32:03.932186+00:00",
+  "updated": "2026-12-27T13:32:03.932186+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -490,43 +490,43 @@
       "source_url": "https://qwenlm.github.io/blog/index.xml"
     },
     {
-      "id": "2154c14480553de6",
-      "title": "Spectral Representation-based Reinforcement Learning",
-      "source": "Journal of Machine Learning Research",
-      "group": "Academic publications",
-      "topic": "LLMs & Foundation Models",
-      "published": "",
-      "url": "https://jmlr.org/papers/v27/25-3174.html",
-      "source_url": "https://jmlr.org/jmlr.xml"
-    },
-    {
-      "id": "0cd05e7ec4f8dcb6",
-      "title": "Enhancing Causal Effect Estimation with Diffusion-Generated Data",
+      "id": "4ce078b7659039bb",
+      "title": "Learning Probabilistic Filters with Strictly Proper Scoring Rules",
       "source": "Journal of Machine Learning Research",
       "group": "Academic publications",
       "topic": "General AI Research",
       "published": "",
-      "url": "https://jmlr.org/papers/v27/25-0717.html",
+      "url": "https://jmlr.org/papers/v27/26-2087.html",
       "source_url": "https://jmlr.org/jmlr.xml"
     },
     {
-      "id": "4ce55ab8608102d9",
-      "title": "PILA: Physics-Informed Low Rank Augmentation for Interpretable Earth Observation",
+      "id": "6aac51ecf6c3f4c7",
+      "title": "Certified Monotone Set Learning via Order-Reflecting Invariant Representations",
       "source": "Journal of Machine Learning Research",
       "group": "Academic publications",
-      "topic": "ML Systems & Efficiency",
+      "topic": "General AI Research",
       "published": "",
-      "url": "https://jmlr.org/papers/v27/25-3154.html",
+      "url": "https://jmlr.org/papers/v27/26-1461.html",
       "source_url": "https://jmlr.org/jmlr.xml"
     },
     {
-      "id": "c022435ea29257fb",
-      "title": "LocalKMeans: Convergence of Lloyd’s Algorithm with Distributed Local Iterations",
+      "id": "ef93919475941ea8",
+      "title": "On the Condition Number Dependency in Bilevel Optimization",
       "source": "Journal of Machine Learning Research",
       "group": "Academic publications",
-      "topic": "ML Systems & Efficiency",
+      "topic": "General AI Research",
       "published": "",
-      "url": "https://jmlr.org/papers/v27/25-2787.html",
+      "url": "https://jmlr.org/papers/v27/25-2860.html",
+      "source_url": "https://jmlr.org/jmlr.xml"
+    },
+    {
+      "id": "4925e1d8e39782b1",
+      "title": "Towards a Unified Analysis of Neural Networks in Nonparametric Instrumental Variable Regression: Optimization and Generalization",
+      "source": "Journal of Machine Learning Research",
+      "group": "Academic publications",
+      "topic": "General AI Research",
+      "published": "",
+      "url": "https://jmlr.org/papers/v27/25-2830.html",
       "source_url": "https://jmlr.org/jmlr.xml"
     }
   ]
