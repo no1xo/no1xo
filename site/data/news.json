@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T13:32:03.932186+00:00",
-  "updated": "2026-12-27T13:32:03.932186+00:00",
+  "generated_at": "2026-12-28T16:53:32.910418+00:00",
+  "updated": "2026-12-28T16:53:32.910418+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -9,6 +9,26 @@
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
+    {
+      "id": "b9d3fd04362da4be",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "LLMs & Foundation Models",
+      "published": "2026-12-28T16:30:45+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "bb655b0433d72ed2",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-28T16:00:00+00:00",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
+    },
     {
       "id": "a5cd8b4c35bb8569",
       "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -50,22 +70,12 @@
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
-      "id": "172b42babdbafe5f",
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-23T16:21:50+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
       "id": "7d56e53af66c6f03",
       "title": "Transforming raw NMR spectra into precise molecular structures",
       "source": "Google Research",
       "group": "AI labs",
       "topic": "General AI Research",
-      "published": "2026-12-23T15:21:10+00:00",
+      "published": "2026-12-23T15:21:00+00:00",
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "source_url": "https://research.google/blog/rss/"
     },
@@ -337,16 +347,6 @@
       "topic": "LLMs & Foundation Models",
       "published": "2026-12-17T17:00:00+00:00",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
-    },
-    {
-      "id": "e5453592470cc1df",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "source": "Google AI",
-      "group": "AI labs",
-      "topic": "General AI Research",
-      "published": "2026-12-17T17:00:00+00:00",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
     },
     {
