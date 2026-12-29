@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T16:53:32.910418+00:00",
-  "updated": "2026-12-28T16:53:32.910418+00:00",
+  "generated_at": "2026-12-29T15:10:44.799970+00:00",
+  "updated": "2026-12-29T15:10:44.799970+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -9,6 +9,26 @@
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
+    {
+      "id": "29a94ad86f3e6924",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-28T18:05:17+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "e866f46456a6f44b",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-28T17:08:11+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
     {
       "id": "b9d3fd04362da4be",
       "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
@@ -47,26 +67,6 @@
       "topic": "Agents & Tool Use",
       "published": "2026-12-24T01:38:04+00:00",
       "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-      "id": "6c60bc4d4c641e9d",
-      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "General AI Research",
-      "published": "2026-12-23T23:54:25+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-      "id": "5576c234f354a465",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-23T21:52:19+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
