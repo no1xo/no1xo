@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:10:44.799970+00:00",
-  "updated": "2026-12-29T15:10:44.799970+00:00",
+  "generated_at": "2026-12-30T14:29:52.339162+00:00",
+  "updated": "2026-12-30T14:29:52.339162+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -9,6 +9,46 @@
   "policy": "Link-only index: title, publisher, date and canonical URL. No abstracts, descriptions, article bodies, images or full text are republished.",
   "topic_method": "Deterministic keyword classification using headlines only; one primary topic per item.",
   "items": [
+    {
+      "id": "9946bd40ebdad60e",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "General AI Research",
+      "published": "2026-12-29T16:52:04+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "42db885fcb72ade2",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "source": "AWS Machine Learning",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-29T16:50:05+00:00",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
+    },
+    {
+      "id": "2270658696fa7f50",
+      "title": "60 of our biggest announcements in 2026",
+      "source": "Google AI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-29T15:00:00+00:00",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
+    },
+    {
+      "id": "3a38614c1e110685",
+      "title": "The latest AI news we announced in December 2026",
+      "source": "Google AI",
+      "group": "AI labs",
+      "topic": "General AI Research",
+      "published": "2026-12-29T15:00:00+00:00",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
+    },
     {
       "id": "29a94ad86f3e6924",
       "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
@@ -30,16 +70,6 @@
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
-      "id": "b9d3fd04362da4be",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-28T16:30:45+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
       "id": "bb655b0433d72ed2",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "source": "Google AI",
@@ -58,16 +88,6 @@
       "published": "2026-12-24T16:40:00+00:00",
       "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
       "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-    },
-    {
-      "id": "99bfe6a1aca0fd4c",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "source": "AWS Machine Learning",
-      "group": "Open-source & developer",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-24T01:38:04+00:00",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
     },
     {
       "id": "7d56e53af66c6f03",
@@ -280,16 +300,6 @@
       "source_url": "https://research.google/blog/rss/"
     },
     {
-      "id": "5deaeedc4f145dbf",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "source": "Google AI",
-      "group": "AI labs",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-18T16:00:00+00:00",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
-    },
-    {
       "id": "69748ed582278ac1",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "source": "Hugging Face",
@@ -338,16 +348,6 @@
       "published": "2026-12-17T17:15:10+00:00",
       "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
       "source_url": "https://developer.nvidia.com/blog/category/generative-ai/feed/"
-    },
-    {
-      "id": "c55ac896ce09b958",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "source": "Google AI",
-      "group": "AI labs",
-      "topic": "LLMs & Foundation Models",
-      "published": "2026-12-17T17:00:00+00:00",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
     },
     {
       "id": "d2c5683a0005f254",
