@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T15:06:04.519484+00:00",
-  "updated": "2027-01-01T15:06:04.519484+00:00",
+  "generated_at": "2027-01-02T13:52:08.010326+00:00",
+  "updated": "2027-01-02T13:52:08.010326+00:00",
   "source_count": 13,
   "item_count": 52,
   "failed_sources": [
@@ -28,6 +28,16 @@
       "published": "2026-12-31T16:00:00+00:00",
       "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
       "source_url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+      "id": "bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face",
+      "group": "Open-source & developer",
+      "topic": "Agents & Tool Use",
+      "published": "2026-12-31T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_url": "https://huggingface.co/blog/feed.xml"
     },
     {
       "id": "610b85876180905a",
@@ -58,16 +68,6 @@
       "published": "2026-12-30T16:32:47+00:00",
       "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/feed/"
-    },
-    {
-      "id": "bd9980bea6647d2d",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "source": "Hugging Face",
-      "group": "Open-source & developer",
-      "topic": "Agents & Tool Use",
-      "published": "2026-12-30T00:00:00+00:00",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source_url": "https://huggingface.co/blog/feed.xml"
     },
     {
       "id": "2270658696fa7f50",
